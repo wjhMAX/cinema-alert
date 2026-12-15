@@ -1,0 +1,35 @@
+name: 排片提醒
+on:
+  push:
+    branches: [main]
+    paths: ['rules.json', '.github/workflows/check.yml', 'monitor.py']
+  schedule:
+    - cron: '2-59/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      test:
+        description: 仅测试邮件（生成测试 Issue，不消耗提醒）
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: cinema-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: 首次部署测试邮件
+        if: github.event_name == 'push' && github.event.head_commit.message == 'Create check.yml'
+        run: TEST_MAIL=true python3 monitor.py
+      - run: python3 monitor.py
+        env:
+          TEST_MAIL: ${{ inputs.test }}
