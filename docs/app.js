@@ -1,5 +1,6 @@
 const $=id=>document.getElementById(id)
-const repo='wjhMAX/cinema-alert', site='https://github.com/'+repo
+const repo='wjhMAX/cinema-alert'
+const endpoint='https://script.google.com/macros/s/AKfycbyvMCGj3TWubF7BxUXNaCAc9_h67NUH-kwVvAoSSVqdo1myFfkYSJ7VtcGBJP5yJWdlqg/exec'
 const raw='https://raw.githubusercontent.com/'+repo+'/main/'
 let rules,revision,cinemas,films,editing,cid
 function el(tag,text,cls){
@@ -25,7 +26,6 @@ const paths={
   prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7',
   edit:'M4 20l1-5L17 3l4 4L9 19zM14 6l4 4',
   trash:'M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7',
-  arrow:'M5 12h14m-6-6 6 6-6 6',
   bell:'M5 16h14l-2-4V9a5 5 0 0 0-10 0v3zM10 20h4'
 }
 function icon(key){
@@ -75,6 +75,7 @@ function preview(f){
 let page=0,category='soon',limit=18
 function render(){
   const list=$('list'),pages=$('pages')
+  page=Math.max(0,page)
   list.replaceChildren()
   pages.replaceChildren()
   $('count').textContent=rules.length
@@ -108,7 +109,7 @@ function render(){
   const edit=button('修改',()=>openForm(r))
   edit.prepend(icon('edit'))
   actions.append(edit,control('trash','删除',()=>{
-    if(confirm('删除《'+r.movie+'》的监控？在 GitHub 确认后生效。'))submit('delete',{id:r.id})
+    if(confirm('删除《'+r.movie+'》的监控？'))submit('delete',{id:r.id})
   }))
   detail.append(preview(f),info,actions)
   card.append(detail)
@@ -123,31 +124,38 @@ async function read(url){
     return await res.text()
   }finally{clearTimeout(timeout)}
 }
+async function cloud(task){
+  const options={cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(35000)}
+  if(task)Object.assign(options,{method:'POST',body:JSON.stringify(task)})
+  const res=await fetch(endpoint,options)
+  const data=await res.json()
+  if(data.error)return data
+  if(!res.ok||!Array.isArray(data.rules)||!Number.isInteger(data.revision))throw Error()
+  return data
+}
 async function load(){
+  if(saving)return
+  $('list').inert=true
   $('reload').disabled=$('add').disabled=true
 
   $('hint').textContent='正在读取规则…'
   try{
     const stamp='?v='+Date.now()
-    const [data,movies,txt]=await Promise.all([
+    const [data,movies,state]=await Promise.all([
       read(raw+'docs/catalog.json'+stamp).catch(()=>read('catalog.json')),
       read(raw+'docs/movies.json'+stamp).catch(()=>read('movies.json')).catch(()=>'[]'),
-      read(raw+'rules.json'+stamp).catch(async()=>{
-        const obj=JSON.parse(await read('https://api.github.com/repos/'+repo+'/contents/rules.json'))
-        return new TextDecoder().decode(Uint8Array.from(atob(obj.content),x=>x.charCodeAt(0)))
-      })])
+      cloud()])
     cinemas=JSON.parse(data).cinemas
     films=JSON.parse(movies)
-    rules=JSON.parse(txt)
-    const enc=new TextEncoder(),bytes=enc.encode(txt)
-    const hash=await crypto.subtle.digest('SHA-1',enc.encode('blob '+bytes.length+'\0'+txt))
-    revision=Array.from(new Uint8Array(hash),x=>x.toString(16).padStart(2,'0')).join('')
+    rules=state.rules
+    revision=state.revision
+    $('list').inert=false
     $('hint').textContent=''
     $('add').disabled=false
     $('filter').disabled=false
     render()
     gallery()
-  }catch(e){$('hint').textContent='未能读取 GitHub 数据，请检查网络后刷新。'}
+  }catch(e){$('hint').textContent='加载失败，请检查 Google 脚本和片单网络后刷新。'}
   finally{$('reload').disabled=false}
 }
 
@@ -311,6 +319,7 @@ function showPreview(f){
   }
 }
 function openForm(r,f){
+  if(saving||$('reload').disabled)return
   editing=r
   $('title').textContent=r?'修改监控':'添加监控'
   $('choices').replaceChildren()
@@ -372,14 +381,35 @@ $('form').onsubmit=e=>{
   if(!movie||(!$('other').hidden&&!hall)||/[\x00-\x1f@<>]/.test(movie+hall))return alert('请检查电影和影厅名称')
   submit(editing?'edit':'add',{id:editing?.id||crypto.randomUUID(),cinema:Number(cid),movie,hall})
 }
-function submit(action,fields){
-  const task={action,revision,...fields}
-  const name={add:'添加',edit:'修改',delete:'删除'}[action]
-  const url=new URL(site+'/issues/new')
-  url.searchParams.set('title','[影院管理] '+name+'监控')
-  url.searchParams.set('body','请确认'+name+'这条公开监控。提交后会自动处理，无需修改下方内容。\n\n~~~json\n'+JSON.stringify(task)+'\n~~~')
-  location.assign(url.href)
+let saving=false
+async function submit(action,fields){
+  if(saving||$('reload').disabled)return
+  saving=true
+  $('close').disabled=$('form').inert=$('list').inert=$('reload').disabled=$('add').disabled=true
+  $('save').textContent=$('hint').textContent='正在保存…'
+  try{
+    const state=await cloud({action,revision,...fields})
+    if(state.error){
+      $('hint').textContent=''
+      alert(state.error)
+      return
+    }
+    rules=state.rules
+    revision=state.revision
+    if(action!=='delete')page=rules.findIndex(r=>r.id===fields.id)
+    $('box').close()
+    render()
+    gallery()
+    $('hint').textContent=action==='delete'?'已删除':'已保存'
+  }catch{
+    $('hint').textContent='未能确认保存结果，请刷新核对。'
+    alert($('hint').textContent)
+  }finally{
+    $('save').textContent='保存'
+    $('close').disabled=$('form').inert=$('list').inert=$('reload').disabled=$('add').disabled=saving=false
+  }
 }
+$('box').oncancel=e=>{if(saving)e.preventDefault()}
 $('close').onclick=()=>$('box').close()
 $('add').onclick=()=>openForm()
 $('reload').onclick=load

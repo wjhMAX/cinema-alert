@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#101113">
 <title>放映信箱 · 天津</title>
 <link rel="stylesheet" href="cinema.css?v=5">
-<script defer src="app.js?v=7"></script>
+<script defer src="app.js?v=8"></script>
 </head>
 <body>
 <header><div class="wrap flex">
@@ -33,7 +33,7 @@
 </main>
 <footer class="wrap flex">
   <span data-icon="clock">每 5 分钟检查 · 每条仅提醒一次</span>
-  <div><a href="https://script.google.com/home/executions">检查记录</a><a href="https://github.com/wjhMAX/cinema-alert/issues?q=is%3Aissue+sort%3Acreated-desc">提交记录</a><a href="https://github.com/wjhMAX/cinema-alert/actions/workflows/catalog.yml">更新片单</a></div>
+  <div><a href="https://script.google.com/home/executions">检查记录</a><a href="https://github.com/wjhMAX/cinema-alert/actions/workflows/catalog.yml">更新片单</a></div>
 </footer>
 <dialog id="filters" aria-labelledby="filterTitle">
   <div class="flex top"><h2 id="filterTitle">待映筛选</h2><button id="cancelFilter" class="icon" data-icon="x" aria-label="关闭筛选"></button></div>
@@ -58,8 +58,8 @@
       <label for="hall">影厅</label>
       <select id="hall"></select>
       <input id="other" hidden placeholder="如 6号、CINITY" maxlength="100">
-      <button class="primary" type="submit" data-icon="arrow">去 GitHub 确认</button>
-      <small>规则公开，仅 wjhMAX 可提交</small>
+      <button class="primary" type="submit" id="save">保存</button>
+      <small>任何人均可修改监控</small>
       <button type="button" id="hideFilm" hidden>隐藏这部电影</button>
     </div>
   </form>
