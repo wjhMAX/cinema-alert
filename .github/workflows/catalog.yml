@@ -1,0 +1,22 @@
+name: 更新天津影院与影片
+on:
+  schedule:
+    - cron: '18 20 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 catalog.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/catalog.json
+          if ! git diff --cached --quiet; then
+            git commit -m '刷新影院目录'
+            git push
+          fi
