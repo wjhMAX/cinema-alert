@@ -11,12 +11,19 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - run: python3 movies.py
+        id: movies
+        continue-on-error: true
+      - run: python3 catalog.py
+        id: halls
+        continue-on-error: true
       - run: |
-          python3 catalog.py
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/catalog.json
+          git add docs/catalog.json docs/movies.json
           if ! git diff --cached --quiet; then
             git commit -m '刷新影院目录'
             git push
           fi
+      - if: steps.movies.outcome == 'failure' || steps.halls.outcome == 'failure'
+        run: exit 1

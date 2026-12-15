@@ -3,6 +3,21 @@
 <title>放映信箱 · 排片提醒</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f4ed;color:#172f32;font:15px/1.6 system-ui,sans-serif}main,header{max-width:840px;margin:auto;padding:0 20px}header{display:flex;align-items:center;justify-content:space-between;padding-block:20px}strong{font-size:18px;letter-spacing:1px}button,a,input,select{font:inherit}button,a{cursor:pointer;color:inherit;text-decoration:none}button{border:0;border-radius:12px;padding:11px 16px;background:#e8eee9;font-weight:600}button:active{transform:translateY(1px)}button:disabled{opacity:.45;cursor:wait}small,p,footer{color:#597071;font-size:13px;margin:6px 0}header button{background:transparent;padding:7px}section{position:relative;border-radius:22px;overflow:hidden;background:#132b31;color:white;padding:26px 24px}svg{position:absolute;right:-16px;top:0;height:100%;width:48%;pointer-events:none}section small{color:#abe7c6;letter-spacing:2px}h1,h2,h3{margin:0;line-height:1.35}h1{font-size:clamp(25px,5vw,36px);margin:8px 0 22px}section button{background:#bafb98;color:#132b31;position:relative}nav,.line{display:flex;justify-content:space-between;align-items:center;gap:8px}nav{margin:24px 1px 14px}h2{font-size:19px}article{background:white;border:1px solid #dce3d9;padding:20px;border-radius:18px;margin-bottom:14px}h3{font-size:22px;overflow-wrap:anywhere}article p{font-size:15px;color:#365558}article b{display:inline-block;background:#eaf5eb;color:#217253;padding:4px 10px;border-radius:8px;font-size:13px;margin:4px 0 14px}article .line:last-child{border-top:1px dashed #d7ded9;padding-top:12px}article button{padding:7px 14px;font-size:14px}a{color:#176952;text-decoration:underline;text-underline-offset:3px}footer{padding:12px 0 40px}dialog{border:0;border-radius:20px;width:min(94vw,500px);padding:22px;max-height:92dvh;color:inherit}dialog::backdrop{background:#0d2229aa}input,select{padding:11px;border:1px solid #ccd8d4;border-radius:10px;width:100%;background:#fff;color:#172f32;font-size:16px}label{font-weight:600;display:block;margin:16px 0 6px}.results{max-height:180px;overflow:auto}.results button{text-align:left;display:block;border-radius:0;background:white;border-bottom:1px solid #eee;width:100%;font-size:14px}.results small{display:block}.main{background:#165849;color:white;width:100%;margin-top:17px}.warn{color:#a33424;background:#fff1ed}.sub{font-size:12px;white-space:nowrap;color:#60726c}.problem{color:#a33424}#close{padding:5px 13px}#hint{overflow-wrap:anywhere}
+#tabs{display:flex;gap:4px;padding:4px;background:#edf2ee;border-radius:13px;margin-top:10px}
+#tabs button{flex:1;padding:8px 0;color:#526966;background:transparent;font-size:14px}
+#tabs [aria-pressed=true]{background:#165849;color:white}
+#sort{display:block;margin:9px 1px 4px}
+#films{max-height:min(35dvh,330px);overscroll-behavior:contain}
+#films button{display:flex;gap:12px;align-items:center;padding:10px 3px;font-size:15px}
+#films button:hover,#films button:focus-visible{background:#f2f7ef}
+#films img,.poster{width:40px;height:56px;object-fit:cover;border-radius:5px;background:#e3ede6;flex:none}
+.poster{display:grid;place-items:center;color:#416959}
+#films span{line-height:1.4}
+#films small{margin:4px 0 0;font-weight:400;font-size:12px}
+#films em{font-style:normal;font-weight:600;white-space:nowrap;font-size:12px;margin-left:auto;color:#176952;background:#eaf5eb;padding:3px 7px;border-radius:7px}
+#films p{padding:10px}
+#movie:focus{outline:2px solid #278268}
+@media(max-width:480px){dialog{padding:16px;max-height:96dvh}label{margin-top:10px}#films{max-height:219px}#films button{padding-block:8px}#help{font-size:12px;margin-bottom:0}#addr{display:block;line-height:1.35}.main{margin-top:8px}}
 </style>
 <header><strong>◈　放映信箱</strong><button id="reload">↻　刷新</button></header>
 <main>
@@ -16,9 +31,11 @@
 <dialog id="box"><div class="line"><h2 id="title"></h2><button id="close" aria-label="关闭">×</button></div>
 <form id="form">
 <label for="cin">影院</label><input id="cin" autocomplete="off" placeholder="搜天津影院、商圈或输入猫眼影院编号" required><div id="choices" class="results"></div><small id="addr"></small>
-<label for="movie">电影</label><input id="movie" autocomplete="off" placeholder="选影片或输入完整片名" maxlength="100" required><div id="films" class="results"></div>
+<label for="movie">电影</label><input id="movie" autocomplete="off" placeholder="搜索电影或输入完整片名" maxlength="100" required>
+<div id="picker"><div id="tabs" role="group" aria-label="电影分类"><button type="button" id="now">正在上映</button><button type="button" id="soon">即将上映</button></div>
+<small id="sort" aria-live="polite"></small><div id="films" class="results"></div></div>
 <label for="hall">影厅</label><select id="hall"></select><input id="other" hidden placeholder="例如 6号 或 CINITY" maxlength="100">
 <p>可选影厅来自近期排片。未列出的厅可自填关键词。</p>
 <button type="submit" class="main">下一步 · 在 GitHub 确认</button></form>
-<p id="help">请用 wjhMAX 提交预填好的 Issue，等它自动关闭后返回刷新。无需编辑正文。</p></dialog>
-<script src="app.js"></script></html>
+<p id="help">用 wjhMAX 提交，无需改正文。自动关闭后返回刷新。</p></dialog>
+<script src="app.js?v=films1"></script></html>

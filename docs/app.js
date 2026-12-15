@@ -43,13 +43,15 @@ async function load(){
   $('hint').textContent='正在读取规则…'
   try{
     const stamp='?v='+Date.now()
-    const [data,txt]=await Promise.all([
+    const [data,movies,txt]=await Promise.all([
       read(raw+'docs/catalog.json'+stamp).catch(()=>read('catalog.json')),
+      read(raw+'docs/movies.json'+stamp).catch(()=>read('movies.json')).catch(()=>'[]'),
       read(raw+'rules.json'+stamp).catch(async()=>{
         const obj=JSON.parse(await read('https://api.github.com/repos/'+repo+'/contents/rules.json'))
         return new TextDecoder().decode(Uint8Array.from(atob(obj.content),x=>x.charCodeAt(0)))
       })])
-    ;({cinemas,films}=JSON.parse(data))
+    cinemas=JSON.parse(data).cinemas
+    films=JSON.parse(movies)
     rules=JSON.parse(txt)
     const enc=new TextEncoder(),bytes=enc.encode(txt)
     const hash=await crypto.subtle.digest('SHA-1',enc.encode('blob '+bytes.length+'\0'+txt))
@@ -94,6 +96,10 @@ function openForm(r){
   $('choices').replaceChildren()
   $('films').replaceChildren()
   $('movie').value=r?.movie||''
+  category='soon'
+  query=''
+  showFilms()
+  $('picker').hidden=!!r
   selectCinema(String(r?.cinema||rules[0]?.cinema||40320),r?.hall)
   $('box').showModal()
   $('close').focus()
@@ -103,22 +109,72 @@ function showCities(query){
   const q=normalize(query)
   let options=Object.entries(cinemas).filter(([id,[n,a]])=>normalize(id+n+a).includes(q)).map(([id,[n,a]])=>[id,n,a])
   if(/^[1-9]\d{0,7}$/.test(q)&&!cinemas[q])options.unshift([q,'使用猫眼编号 '+q])
-  suggest('choices',options,selectCinema)
+  suggest('choices',options,key=>{
+    selectCinema(key)
+    if(!$('movie').value)showFilms()
+  })
 }
 $('cin').oninput=()=>{cid=null;$('addr').textContent='请从列表选择影院';showCities($('cin').value)}
+let category='soon',query=''
+function showFilms(auto=false){
+  $('picker').hidden=false
+  const today=new Date(Date.now()+8*3600000).toISOString().slice(0,10)
+  const sets={soon:[],now:[]}
+  for(const f of films){
+    const out=f.date?f.date<=today:f.released
+    sets[out?'now':'soon'].push(f)
+  }
+  sets.soon.sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'))
+  sets.now=sets.now.map((f,i)=>({...f,rank:i+1}))
+  for(const k of ['now','soon'])sets[k]=sets[k].filter(f=>normalize(f.name).includes(query))
+  if(auto&&!sets[category].length&&query)category=sets.soon.length?'soon':sets.now.length?'now':category
+  for(const k of ['now','soon']){
+    $(k).setAttribute('aria-pressed',String(category===k))
+    $(k).textContent=(k==='now'?'正在上映':'即将上映')+' '+sets[k].length
+  }
+  const soon=category==='soon'
+  $('sort').textContent=soon?'按上映日期从近到远 · 未定档排在最后':'按猫眼热映榜顺序 · 热门优先'
+  const box=$('films')
+  box.replaceChildren()
+  box.scrollTop=0
+  sets[category].forEach(f=>{
+    const row=button('',()=>{
+      $('movie').value=f.name
+      $('picker').hidden=true
+      $('movie').blur()
+    })
+    const fallback=el('span',f.name[0],'poster')
+    if(f.poster){
+      const img=document.createElement('img')
+      img.alt=''
+      img.loading='lazy'
+      img.referrerPolicy='no-referrer'
+      img.onerror=()=>img.replaceWith(fallback)
+      img.src=f.poster
+      row.append(img)
+    }else row.append(fallback)
+    const info=el('span',f.name)
+    const days=(Date.parse(f.date)-Date.parse(today))/86400000
+    info.append(el('small',f.date?f.date.replaceAll('-','.')+' 上映':'上映日期待定'))
+    row.append(info,el('em',soon?(f.date?(days===1?'明天':days+' 天后'):'待定'):'No. '+f.rank))
+    box.append(row)
+  })
+  if(!box.children.length)box.append(el('p','没有匹配的影片，可直接输入完整片名。'))
+}
+for(const k of ['now','soon'])$(k).onclick=()=>{category=k;showFilms()}
 $('movie').oninput=$('movie').onfocus=e=>{
   $('choices').replaceChildren()
-  const q=e.type==='focus'?'':normalize(e.target.value)
+  query=e.type==='focus'?'':normalize(e.target.value)
   if(e.type==='focus')e.target.select()
-  suggest('films',films.filter(f=>normalize(f).includes(q)).map(f=>[f,f]),f=>$('movie').value=f)
+  showFilms(true)
 }
 $('form').addEventListener('focusin',e=>{
-  if(!['movie','cin',''].includes(e.target.id)){
+  if(['hall','other'].includes(e.target.id)){
     $('choices').replaceChildren()
-    $('films').replaceChildren()
+    $('picker').hidden=true
   }
 })
-$('cin').addEventListener('focus',()=>$('films').replaceChildren())
+$('cin').addEventListener('focus',()=>$('picker').hidden=true)
 $('form').onsubmit=e=>{
   e.preventDefault()
   if(!cid)return alert('请从列表选择影院')
