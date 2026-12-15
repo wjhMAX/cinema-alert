@@ -155,16 +155,19 @@ async function load(){
 }
 
 const prefKey='cinema-alert.upcoming.v1'
-const thresholds=new Map([[0,'不限'],[1000,'1000+'],[5000,'5000+'],[10000,'1万+'],[50000,'5万+'],[100000,'10万+']])
-const defaultPrefs=()=>({min:5000,dated:true,hidden:[]})
+const thresholds=new Map([[0,'不限'],[1000,'1000+'],[5000,'5000+'],[10000,'1万+'],[20000,'2万+'],[50000,'5万+'],[100000,'10万+']])
+const defaultPrefs=()=>({min:20000,dated:true,hidden:[]})
 let prefs=defaultPrefs(),draft
 try{
   const p=JSON.parse(localStorage.getItem(prefKey))
-  if(p && thresholds.has(p.min) && typeof p.dated==='boolean' && Array.isArray(p.hidden))prefs=p
+  if(p && thresholds.has(p.min) && typeof p.dated==='boolean' && Array.isArray(p.hidden)){
+    prefs=p
+    if(!p.version && p.min===5000)prefs.min=defaultPrefs().min
+  }
 }catch{}
 function savePrefs(next){
   prefs=next
-  try{localStorage.setItem(prefKey,JSON.stringify(prefs))}catch{}
+  try{localStorage.setItem(prefKey,JSON.stringify({...prefs,version:2}))}catch{}
   limit=18
   gallery()
 }
