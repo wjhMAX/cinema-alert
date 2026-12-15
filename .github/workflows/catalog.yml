@@ -1,29 +1,48 @@
 name: 更新天津影院与影片
 on:
-  schedule:
-    - cron: '18 20 * * *'
+  workflow_run:
+    workflows: ["管理排片"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
+concurrency: cinema-directory
 permissions:
   contents: write
 jobs:
   refresh:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.actor.id == github.event.repository.owner.id && github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: due
+        run: |
+          if [ "${{ github.event_name }}" = workflow_dispatch ] || [ "$(cat docs/updated.txt 2>/dev/null)" != "$(TZ=Asia/Shanghai date +%F)" ]; then
+            echo "refresh=true" >> "$GITHUB_OUTPUT"
+          fi
       - run: python3 movies.py
+        if: steps.due.outputs.refresh == 'true'
         id: movies
         continue-on-error: true
       - run: python3 catalog.py
+        if: steps.due.outputs.refresh == 'true'
         id: halls
         continue-on-error: true
-      - run: |
+      - if: steps.due.outputs.refresh == 'true'
+        run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add docs/catalog.json docs/movies.json
+          if [ "${{ steps.movies.outcome }}" = success ] && [ "${{ steps.halls.outcome }}" = success ]; then
+            TZ=Asia/Shanghai date +%F > docs/updated.txt
+            git add docs/updated.txt
+          fi
           if ! git diff --cached --quiet; then
             git commit -m '刷新影院目录'
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
       - if: steps.movies.outcome == 'failure' || steps.halls.outcome == 'failure'
         run: exit 1

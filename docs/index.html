@@ -1,41 +1,55 @@
 <!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#132b31">
-<title>放映信箱 · 排片提醒</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f4f4ed;color:#172f32;font:15px/1.6 system-ui,sans-serif}main,header{max-width:840px;margin:auto;padding:0 20px}header{display:flex;align-items:center;justify-content:space-between;padding-block:20px}strong{font-size:18px;letter-spacing:1px}button,a,input,select{font:inherit}button,a{cursor:pointer;color:inherit;text-decoration:none}button{border:0;border-radius:12px;padding:11px 16px;background:#e8eee9;font-weight:600}button:active{transform:translateY(1px)}button:disabled{opacity:.45;cursor:wait}small,p,footer{color:#597071;font-size:13px;margin:6px 0}header button{background:transparent;padding:7px}section{position:relative;border-radius:22px;overflow:hidden;background:#132b31;color:white;padding:26px 24px}svg{position:absolute;right:-16px;top:0;height:100%;width:48%;pointer-events:none}section small{color:#abe7c6;letter-spacing:2px}h1,h2,h3{margin:0;line-height:1.35}h1{font-size:clamp(25px,5vw,36px);margin:8px 0 22px}section button{background:#bafb98;color:#132b31;position:relative}nav,.line{display:flex;justify-content:space-between;align-items:center;gap:8px}nav{margin:24px 1px 14px}h2{font-size:19px}article{background:white;border:1px solid #dce3d9;padding:20px;border-radius:18px;margin-bottom:14px}h3{font-size:22px;overflow-wrap:anywhere}article p{font-size:15px;color:#365558}article b{display:inline-block;background:#eaf5eb;color:#217253;padding:4px 10px;border-radius:8px;font-size:13px;margin:4px 0 14px}article .line:last-child{border-top:1px dashed #d7ded9;padding-top:12px}article button{padding:7px 14px;font-size:14px}a{color:#176952;text-decoration:underline;text-underline-offset:3px}footer{padding:12px 0 40px}dialog{border:0;border-radius:20px;width:min(94vw,500px);padding:22px;max-height:92dvh;color:inherit}dialog::backdrop{background:#0d2229aa}input,select{padding:11px;border:1px solid #ccd8d4;border-radius:10px;width:100%;background:#fff;color:#172f32;font-size:16px}label{font-weight:600;display:block;margin:16px 0 6px}.results{max-height:180px;overflow:auto}.results button{text-align:left;display:block;border-radius:0;background:white;border-bottom:1px solid #eee;width:100%;font-size:14px}.results small{display:block}.main{background:#165849;color:white;width:100%;margin-top:17px}.warn{color:#a33424;background:#fff1ed}.sub{font-size:12px;white-space:nowrap;color:#60726c}.problem{color:#a33424}#close{padding:5px 13px}#hint{overflow-wrap:anywhere}
-#tabs{display:flex;gap:4px;padding:4px;background:#edf2ee;border-radius:13px;margin-top:10px}
-#tabs button{flex:1;padding:8px 0;color:#526966;background:transparent;font-size:14px}
-#tabs [aria-pressed=true]{background:#165849;color:white}
-#sort{display:block;margin:9px 1px 4px}
-#films{max-height:min(35dvh,330px);overscroll-behavior:contain}
-#films button{display:flex;gap:12px;align-items:center;padding:10px 3px;font-size:15px}
-#films button:hover,#films button:focus-visible{background:#f2f7ef}
-#films img,.poster{width:40px;height:56px;object-fit:cover;border-radius:5px;background:#e3ede6;flex:none}
-.poster{display:grid;place-items:center;color:#416959}
-#films span{line-height:1.4}
-#films small{margin:4px 0 0;font-weight:400;font-size:12px}
-#films em{font-style:normal;font-weight:600;white-space:nowrap;font-size:12px;margin-left:auto;color:#176952;background:#eaf5eb;padding:3px 7px;border-radius:7px}
-#films p{padding:10px}
-#movie:focus{outline:2px solid #278268}
-@media(max-width:480px){dialog{padding:16px;max-height:96dvh}label{margin-top:10px}#films{max-height:219px}#films button{padding-block:8px}#help{font-size:12px;margin-bottom:0}#addr{display:block;line-height:1.35}.main{margin-top:8px}}
-</style>
-<header><strong>◈　放映信箱</strong><button id="reload">↻　刷新</button></header>
-<main>
-<section>
-<svg viewBox="0 0 200 210" aria-hidden="true"><path fill="#205053" d="M0 210 200 0v210Z"/><g transform="rotate(19 126 112)"><path fill="#ffbb75" d="M66 30h114v75a11 11 0 0 0 0 22v66H66v-66a11 11 0 0 0 0-22Z"/><path stroke="#844733" stroke-dasharray="5 4" d="M76 116h94"/><circle cx="123" cy="73" r="31" fill="#173439"/><g fill="#ffbb75"><circle cx="123" cy="56" r="8"/><circle cx="123" cy="90" r="8"/><circle cx="106" cy="73" r="8"/><circle cx="140" cy="73" r="8"/></g><path stroke="#163439" stroke-width="4" stroke-dasharray="2 4 7 3 2 2" d="M86 147h76M86 152h76M86 157h76M86 162h76"/></g></svg>
-<small>天津 · 电影排片</small><h1>首场开售提醒</h1><button id="add" disabled>＋ 添加监控</button></section>
-<nav><h2>我的监控</h2><small id="count"></small></nav>
-<div id="hint" role="status">正在读取规则…</div><div id="list"></div>
-<footer>Google 云端计划每 5 分钟检查一次，实际时间可能延迟。首次匹配可选座场次时发送一次邮件，余座以影院为准。<br>配置和提交记录公开，仅 wjhMAX 的请求生效。<br><a href="https://script.google.com/home/executions">排片检查记录（需登录 Google）</a>　<a href="https://github.com/wjhMAX/cinema-alert/issues?q=is%3Aissue+sort%3Acreated-desc">规则提交记录</a></footer>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101113">
+<title>放映信箱 · 天津</title>
+<link rel="stylesheet" href="cinema.css?v=3">
+<script defer src="app.js?v=3"></script>
+</head>
+<body>
+<header><div class="wrap flex">
+  <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="1" y="3" width="34" height="30" rx="8" fill="#ffca61"/><path d="M6 11l12 9 12-9M6 26l8-8m16 8-8-8" stroke="#171513" fill="none" stroke-width="2.6"/><path d="M8 8h4m4 0h4m4 0h4" stroke="#171513" stroke-width="2.4"/></svg>放映信箱</div>
+  <span class="city" data-icon="pin">天津</span>
+  <button id="reload" class="icon" data-icon="refresh" aria-label="刷新" title="刷新"></button>
+  <button id="add" class="primary" data-icon="plus" disabled>添加监控</button>
+</div></header>
+<main class="wrap">
+  <div class="bar flex"><h1>我的监控 <span id="count"></span></h1><div id="pages" class="flex"></div></div>
+  <div id="hint" role="status">正在读取片单…</div>
+  <div id="list"></div>
+  <div class="toolbar flex">
+    <div id="tabs" class="flex" role="group" aria-label="电影分类">
+      <button id="now">正在上映</button><button id="soon" aria-pressed="true">即将上映</button>
+    </div>
+    <label class="search" data-icon="search"><input id="search" type="search" placeholder="搜索电影" maxlength="100" autocomplete="off" aria-label="搜索电影"></label>
+  </div>
+  <div id="films"></div>
+  <button id="more" hidden>查看更多</button>
 </main>
-<dialog id="box"><div class="line"><h2 id="title"></h2><button id="close" aria-label="关闭">×</button></div>
-<form id="form">
-<label for="cin">影院</label><input id="cin" autocomplete="off" placeholder="搜天津影院、商圈或输入猫眼影院编号" required><div id="choices" class="results"></div><small id="addr"></small>
-<label for="movie">电影</label><input id="movie" autocomplete="off" placeholder="搜索电影或输入完整片名" maxlength="100" required>
-<div id="picker"><div id="tabs" role="group" aria-label="电影分类"><button type="button" id="now">正在上映</button><button type="button" id="soon">即将上映</button></div>
-<small id="sort" aria-live="polite"></small><div id="films" class="results"></div></div>
-<label for="hall">影厅</label><select id="hall"></select><input id="other" hidden placeholder="例如 6号 或 CINITY" maxlength="100">
-<p>可选影厅来自近期排片。未列出的厅可自填关键词。</p>
-<button type="submit" class="main">下一步 · 在 GitHub 确认</button></form>
-<p id="help">用 wjhMAX 提交，无需改正文。自动关闭后返回刷新。</p></dialog>
-<script src="app.js?v=films1"></script></html>
+<footer class="wrap flex">
+  <span data-icon="clock">每 5 分钟检查 · 每条仅提醒一次</span>
+  <div><a href="https://script.google.com/home/executions">检查记录</a><a href="https://github.com/wjhMAX/cinema-alert/issues?q=is%3Aissue+sort%3Acreated-desc">提交记录</a><a href="https://github.com/wjhMAX/cinema-alert/actions/workflows/catalog.yml">更新片单</a></div>
+</footer>
+<dialog id="box" aria-labelledby="title">
+  <div class="flex top"><h2 id="title">添加监控</h2><button id="close" class="icon" aria-label="关闭" data-icon="x"></button></div>
+  <form id="form">
+    <div id="preview"></div>
+    <div class="fields">
+      <label for="movie">电影</label>
+      <input id="movie" placeholder="搜索或输入完整片名" maxlength="100" autocomplete="off" required>
+      <div class="options" id="options"></div>
+      <label for="cin">影院</label>
+      <input id="cin" placeholder="影院、商圈或猫眼编号" autocomplete="off" required>
+      <div class="options" id="choices"></div><small id="addr"></small>
+      <label for="hall">影厅</label>
+      <select id="hall"></select>
+      <input id="other" hidden placeholder="如 6号、CINITY" maxlength="100">
+      <button class="primary" type="submit" data-icon="arrow">去 GitHub 确认</button>
+      <small>规则公开，仅 wjhMAX 可提交</small>
+    </div>
+  </form>
+</dialog>
+<dialog id="zoom" aria-label="海报预览"><button id="dismiss" class="icon" data-icon="x" aria-label="关闭预览"></button><div id="large"></div></dialog>
+</body></html>

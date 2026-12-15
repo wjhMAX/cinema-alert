@@ -14,32 +14,120 @@ function button(label,fn,cls){
   b.onclick=fn
   return b
 }
-function render(){
-  $('list').replaceChildren()
-  $('count').textContent=rules.length+' 条规则'
-  if(!rules.length)$('list').append(el('article','还没有监控，添加一部想看的电影吧。'))
-  for(const r of rules){
-    const card=el('article',''), actions=el('div','','line'), row=el('div','','line')
-    row.append(el('h3','《'+r.movie+'》'),el('span','仅提醒一次','sub'))
-    const link=el('a','影院排片 ↗')
-    link.href='https://www.maoyan.com/cinema/'+r.cinema
-    const buttons=el('div','','line')
-    buttons.append(button('修改',()=>openForm(r)),button('删除',()=>{
-      if(confirm('删除《'+r.movie+'》的这条监控？在 GitHub 提交后生效。'))submit('delete',{id:r.id})
-    },'warn'))
-    actions.append(link,buttons)
-    card.append(row,el('p',cinemas[r.cinema]?.[0]||'影院 '+r.cinema),el('b',r.hall||'全部影厅'),actions)
-    $('list').append(card)
+
+const paths={
+  pin:'M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
+  refresh:'M20 10a8 8 0 1 0-1 7M20 4v6h-6',
+  search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
+  plus:'M12 4v16M4 12h16',x:'M5 5l14 14M5 19L19 5',
+  clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7v5l4 2',
+  prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7',
+  edit:'M4 20l1-5L17 3l4 4L9 19zM14 6l4 4',
+  trash:'M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7',
+  arrow:'M5 12h14m-6-6 6 6-6 6',out:'M6 18L18 6M6 6h12v12',
+  bell:'M5 16h14l-2-4V9a5 5 0 0 0-10 0v3zM10 20h4'
+}
+function icon(key){
+  const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg')
+  svg.setAttribute('viewBox','0 0 24 24')
+  svg.setAttribute('aria-hidden','true')
+  const path=document.createElementNS(ns,'path')
+  path.setAttribute('d',paths[key])
+  svg.append(path)
+  return svg
+}
+document.querySelectorAll('[data-icon]').forEach(n=>n.prepend(icon(n.dataset.icon)))
+function control(key,text,fn){
+  const b=button('',fn,'icon')
+  b.setAttribute('aria-label',text)
+  b.title=text
+  b.append(icon(key))
+  return b
+}
+const normalize=s=>s.normalize('NFKC').toUpperCase().replace(/\s/g,'')
+const today=()=>new Date(Date.now()+28800000).toISOString().slice(0,10)
+const filmOf=name=>films.find(f=>normalize(f.name)===normalize(name))||{name}
+const release=f=>f.date?f.date.replaceAll('-','.')+' 上映':'待定档'
+function poster(f,lazy=false){
+  const tile=el('span','','poster')
+  tile.append(el('span',Array.from(f.name||'映')[0],'fallback'))
+  if(f.poster){
+    const img=new Image()
+    img.alt=''
+    img.referrerPolicy='no-referrer'
+    if(lazy)img.loading='lazy'
+    img.onerror=()=>img.remove()
+    img.src=f.poster
+    tile.append(img)
   }
+  return tile
+}
+function preview(f){
+  const b=button('',()=>{
+    $('large').replaceChildren(poster(f))
+    $('zoom').showModal()
+  },'enlarge')
+  b.setAttribute('aria-label','放大海报 '+f.name)
+  b.append(poster(f))
+  return b
+}
+let page=0,category='soon',limit=18
+function render(){
+  const list=$('list'),pages=$('pages')
+  list.replaceChildren()
+  pages.replaceChildren()
+  $('count').textContent=rules.length
+  if(!rules.length){
+    list.append(button('＋  添加第一条监控',()=>openForm(),'empty'))
+    return
+  }
+  page=Math.min(page,rules.length-1)
+  const move=step=>{page=(page+step+rules.length)%rules.length;render()}
+  if(rules.length>1)pages.append(control('prev','上一条',()=>move(-1)),el('span',(page+1)+' / '+rules.length),control('next','下一条',()=>move(1)))
+  const r=rules[page],f=filmOf(r.movie),card=el('article','')
+  const detail=el('div','','detail'),actions=el('div','','actions flex')
+  if(f.poster){
+    const img=new Image()
+    img.className='backdrop'
+    img.alt=''
+    img.referrerPolicy='no-referrer'
+    img.onerror=()=>img.remove()
+    img.src=f.poster
+    card.append(img)
+  }
+  const name=cinemas[r.cinema]?.[0]||'影院 '+r.cinema
+  const cinema=el('p',/cinity/i.test(r.hall||'')?name.replace(/[（(]CINITY\s*LED[）)]$/i,''):name)
+  cinema.title=name
+  cinema.prepend(icon('pin'))
+  const date=el('span',release(f),'date')
+  const days=(Date.parse(f.date)-Date.parse(today()))/86400000
+  if(days>0)date.append(el('b','距上映 '+days+' 天'))
+  const info=el('div','','info')
+  info.append(el('h2',r.movie),date,cinema,el('strong',r.hall||'全部影厅'))
+  const link=el('a','影院排片')
+  link.href='https://www.maoyan.com/cinema/'+r.cinema
+  link.append(icon('out'))
+  const edit=button('修改',()=>openForm(r))
+  edit.prepend(icon('edit'))
+  actions.append(link,edit,control('trash','删除',()=>{
+    if(confirm('删除《'+r.movie+'》的监控？在 GitHub 确认后生效。'))submit('delete',{id:r.id})
+  }))
+  detail.append(preview(f),info,actions)
+  card.append(detail)
+  list.append(card)
 }
 async function read(url){
-  const res=await fetch(url,{cache:'no-store'})
-  if(!res.ok)throw Error(res.status)
-  return res.text()
+  const controller=new AbortController()
+  const timeout=setTimeout(()=>controller.abort(),9000)
+  try{
+    const res=await fetch(url,{cache:'no-store',signal:controller.signal})
+    if(!res.ok)throw Error(res.status)
+    return await res.text()
+  }finally{clearTimeout(timeout)}
 }
 async function load(){
   $('reload').disabled=$('add').disabled=true
-  $('list').replaceChildren()
+
   $('hint').textContent='正在读取规则…'
   try{
     const stamp='?v='+Date.now()
@@ -59,14 +147,54 @@ async function load(){
     $('hint').textContent=''
     $('add').disabled=false
     render()
+    gallery()
   }catch(e){$('hint').textContent='未能读取 GitHub 数据，请检查网络后刷新。'}
   finally{$('reload').disabled=false}
 }
-const normalize=s=>s.toUpperCase().replace(/\s/g,'')
+
+function groups(query){
+  const d=today(),sets={now:[],soon:[]}
+  for(const f of films){
+    const out=f.date?f.date<=d:f.released
+    if(out)sets.now.push({...f,rank:sets.now.length+1})
+    else sets.soon.push(f)
+  }
+  sets.soon.sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'))
+  for(const k in sets)sets[k]=sets[k].filter(f=>normalize(f.name).includes(normalize(query)))
+  return sets
+}
+function gallery(auto=false){
+  const q=$('search').value.trim(),sets=groups(q)
+  if(auto&&q&&!sets[category].length)category=sets.now.length?'now':'soon'
+  for(const k of ['now','soon']){
+    $(k).setAttribute('aria-pressed',String(category===k))
+    $(k).replaceChildren(document.createTextNode(k==='soon'?'即将上映':'正在上映'),el('small',sets[k].length))
+  }
+  const grid=$('films')
+  grid.replaceChildren()
+  const items=sets[category]
+  for(const f of items.slice(0,limit)){
+    const tile=button('',()=>openForm(null,f),'tile')
+    const image=poster(f,true)
+    if(f.rank)image.append(el('b',String(f.rank).padStart(2,'0'),'rank'))
+    const selected=rules.some(r=>normalize(r.movie)===normalize(f.name))
+    const badge=el('span','',selected?'badge saved':'badge')
+    badge.append(icon(selected?'bell':'plus'))
+    image.append(badge)
+    tile.append(image,el('strong',f.name),el('small',release(f)))
+    tile.title=f.name+' · 添加监控'
+    grid.append(tile)
+  }
+  $('more').hidden=items.length<=limit
+  if(!items.length)grid.append(button(q?'手动添加「'+q+'」':'手动添加电影',()=>openForm(null,{name:q}),'empty'))
+}
+for(const k of ['now','soon'])$(k).onclick=()=>{category=k;limit=18;gallery()}
+$('search').oninput=()=>{limit=18;gallery(true)}
+$('more').onclick=()=>{limit+=18;gallery()}
 function suggest(target,items,fn){
   const box=$(target)
   box.replaceChildren()
-  for(const [key,name,addr] of items.slice(0,60)){
+  for(const [key,name,addr] of items){
     const b=button(name,()=>{fn(key);box.replaceChildren()})
     if(addr)b.append(el('small',addr))
     box.append(b)
@@ -90,91 +218,64 @@ $('hall').onchange=()=>{
   $('other').hidden=!custom
   $('other').required=custom
 }
-function openForm(r){
+
+function showPreview(f){
+  $('preview').replaceChildren(preview(f),el('strong',f.name),el('small',release(f)))
+}
+function openForm(r,f){
   editing=r
   $('title').textContent=r?'修改监控':'添加监控'
   $('choices').replaceChildren()
-  $('films').replaceChildren()
-  $('movie').value=r?.movie||''
-  category='soon'
-  query=''
-  showFilms()
-  $('picker').hidden=!!r
+  $('options').replaceChildren()
+  $('movie').value=r?.movie??f?.name??$('search').value.trim()
   selectCinema(String(r?.cinema||rules[0]?.cinema||40320),r?.hall)
+  showPreview(filmOf($('movie').value))
   $('box').showModal()
   $('close').focus()
+  $('box').scrollTop=0
+  if(!$('movie').value)showOptions('')
 }
-$('cin').onfocus=()=>{$('cin').select();showCities('')}
+function showOptions(q){
+  $('choices').replaceChildren()
+  const sets=groups(q)
+  const options=$('options')
+  options.replaceChildren()
+  for(const [key,label] of [['soon','即将上映'],['now','正在上映']]){
+    if(!sets[key].length)continue
+    options.append(el('small',label))
+    for(const f of sets[key]){
+      const b=button(f.name,()=>{
+        $('movie').value=f.name
+        showPreview(f)
+        options.replaceChildren()
+      })
+      b.prepend(poster(f,true))
+      b.append(el('small',f.date||'待定'))
+      options.append(b)
+    }
+  }
+}
+$('movie').onfocus=()=>{$('movie').select();showOptions('')}
+$('movie').oninput=()=>{const q=$('movie').value.trim();showOptions(q);showPreview(filmOf(q))}
+$('cin').onfocus=()=>{$('options').replaceChildren();$('cin').select();showCities('')}
 function showCities(query){
   const q=normalize(query)
   let options=Object.entries(cinemas).filter(([id,[n,a]])=>normalize(id+n+a).includes(q)).map(([id,[n,a]])=>[id,n,a])
   if(/^[1-9]\d{0,7}$/.test(q)&&!cinemas[q])options.unshift([q,'使用猫眼编号 '+q])
   suggest('choices',options,key=>{
     selectCinema(key)
-    if(!$('movie').value)showFilms()
   })
 }
 $('cin').oninput=()=>{cid=null;$('addr').textContent='请从列表选择影院';showCities($('cin').value)}
-let category='soon',query=''
-function showFilms(auto=false){
-  $('picker').hidden=false
-  const today=new Date(Date.now()+8*3600000).toISOString().slice(0,10)
-  const sets={soon:[],now:[]}
-  for(const f of films){
-    const out=f.date?f.date<=today:f.released
-    sets[out?'now':'soon'].push(f)
-  }
-  sets.soon.sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'))
-  sets.now=sets.now.map((f,i)=>({...f,rank:i+1}))
-  for(const k of ['now','soon'])sets[k]=sets[k].filter(f=>normalize(f.name).includes(query))
-  if(auto&&!sets[category].length&&query)category=sets.soon.length?'soon':sets.now.length?'now':category
-  for(const k of ['now','soon']){
-    $(k).setAttribute('aria-pressed',String(category===k))
-    $(k).textContent=(k==='now'?'正在上映':'即将上映')+' '+sets[k].length
-  }
-  const soon=category==='soon'
-  $('sort').textContent=soon?'按上映日期从近到远 · 未定档排在最后':'按猫眼热映榜顺序 · 热门优先'
-  const box=$('films')
-  box.replaceChildren()
-  box.scrollTop=0
-  sets[category].forEach(f=>{
-    const row=button('',()=>{
-      $('movie').value=f.name
-      $('picker').hidden=true
-      $('movie').blur()
-    })
-    const fallback=el('span',f.name[0],'poster')
-    if(f.poster){
-      const img=document.createElement('img')
-      img.alt=''
-      img.loading='lazy'
-      img.referrerPolicy='no-referrer'
-      img.onerror=()=>img.replaceWith(fallback)
-      img.src=f.poster
-      row.append(img)
-    }else row.append(fallback)
-    const info=el('span',f.name)
-    const days=(Date.parse(f.date)-Date.parse(today))/86400000
-    info.append(el('small',f.date?f.date.replaceAll('-','.')+' 上映':'上映日期待定'))
-    row.append(info,el('em',soon?(f.date?(days===1?'明天':days+' 天后'):'待定'):'No. '+f.rank))
-    box.append(row)
-  })
-  if(!box.children.length)box.append(el('p','没有匹配的影片，可直接输入完整片名。'))
-}
-for(const k of ['now','soon'])$(k).onclick=()=>{category=k;showFilms()}
-$('movie').oninput=$('movie').onfocus=e=>{
-  $('choices').replaceChildren()
-  query=e.type==='focus'?'':normalize(e.target.value)
-  if(e.type==='focus')e.target.select()
-  showFilms(true)
-}
+
 $('form').addEventListener('focusin',e=>{
   if(['hall','other'].includes(e.target.id)){
     $('choices').replaceChildren()
-    $('picker').hidden=true
+    $('options').replaceChildren()
   }
 })
-$('cin').addEventListener('focus',()=>$('picker').hidden=true)
+$('dismiss').onclick=()=>$('zoom').close()
+$('zoom').onclick=()=>$('zoom').close()
 $('form').onsubmit=e=>{
   e.preventDefault()
   if(!cid)return alert('请从列表选择影院')
