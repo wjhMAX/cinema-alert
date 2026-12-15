@@ -4,27 +4,23 @@
   "name": "复仇者联盟5",
   "date": "2026-12-16",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429581425c14d25ced8185c7ed8d10d6fc0a.jpeg?imageMogr2/quality/80",
+  "wish": 1452702,
   "released": false
- },
- {
-  "id": 1604748,
-  "name": "什么意思夫妇",
-  "date": "2026-10-01",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586ebf83cb5c296cb42d58b63c2824575.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1589333,
-  "name": "泥面人",
-  "date": "2026-11-27",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cc8bf87051114dc7995179357f0395.jpg?imageMogr2/quality/80",
-  "released": true
  },
  {
   "id": 1552906,
   "name": "神探之痕迹",
   "date": "2026-10-01",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589aea4b81e327392a78653c491a0764b.jpg?imageMogr2/quality/80",
+  "wish": 227371,
+  "released": true
+ },
+ {
+  "id": 1604748,
+  "name": "什么意思夫妇",
+  "date": "2026-10-01",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586ebf83cb5c296cb42d58b63c2824575.jpg?imageMogr2/quality/80",
+  "wish": 164622,
   "released": true
  },
  {
@@ -32,6 +28,7 @@
   "name": "悲惨世界",
   "date": "2026-12-04",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c8b09a125ce8014b1a658bd29826ce.png?imageMogr2/quality/80",
+  "wish": 30259,
   "released": true
  },
  {
@@ -39,13 +36,15 @@
   "name": "生化危机：爆发夜",
   "date": "2026-10-05",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586e3d6c8b5294fa46776d99a3218655e.png?imageMogr2/quality/80",
+  "wish": 275875,
   "released": true
  },
  {
-  "id": 1462628,
-  "name": "欢迎来龙餐馆",
-  "date": "2026-08-11",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586ebf8bf8c73525cb7dffdadf2f0704a.jpg?imageMogr2/quality/80",
+  "id": 1589333,
+  "name": "泥面人",
+  "date": "2026-11-27",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cc8bf87051114dc7995179357f0395.jpg?imageMogr2/quality/80",
+  "wish": 22054,
   "released": true
  },
  {
@@ -53,6 +52,7 @@
   "name": "偷偷藏不住",
   "date": "2026-12-12",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958145be77eac6c8b07abc2ede4071e03d.jpg?imageMogr2/quality/80",
+  "wish": 45311,
   "released": true
  },
  {
@@ -60,6 +60,7 @@
   "name": "饥饿游戏：收获日出",
   "date": "2026-11-20",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c1fa4a1a21901e8ab87f78ac04a7a4.jpg?imageMogr2/quality/80",
+  "wish": 65695,
   "released": true
  },
  {
@@ -67,13 +68,15 @@
   "name": "魔法秘境",
   "date": "2026-11-27",
   "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429586e4946e3b786d8a125542430e2a72b4.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 45415,
   "released": true
  },
  {
-  "id": 1436456,
-  "name": "戴高乐之战：淬炼时代",
-  "date": "2026-12-11",
-  "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e42958143d68d3c8be3d69d92405262721d4e.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "id": 1462628,
+  "name": "欢迎来龙餐馆",
+  "date": "2026-08-11",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586ebf8bf8c73525cb7dffdadf2f0704a.jpg?imageMogr2/quality/80",
+  "wish": 197715,
   "released": true
  },
  {
@@ -81,6 +84,7 @@
   "name": "珠穆朗玛：云中彼岸",
   "date": "2026-11-06",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586ec8b5c214dcd818c55251c01538e75.jpg?imageMogr2/quality/80",
+  "wish": 29698,
   "released": true
  },
  {
@@ -88,20 +92,15 @@
   "name": "见春天",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295814bf89a119bfd8185dea52aac674b91.jpg?imageMogr2/quality/80",
+  "wish": 50729,
   "released": false
  },
  {
-  "id": 1535847,
-  "name": "喜欢了你一整个青春",
-  "date": "2026-12-05",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c3e777e15d593b69ac363543a1003a.jpeg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1545360,
-  "name": "奥德赛",
-  "date": "2026-08-14",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b7bf877e82bf4ea94b3f71a8b7fea1c.JPG?imageMogr2/quality/80",
+  "id": 1436456,
+  "name": "戴高乐之战：淬炼时代",
+  "date": "2026-12-11",
+  "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e42958143d68d3c8be3d69d92405262721d4e.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 2643,
   "released": true
  },
  {
@@ -109,13 +108,7 @@
   "name": "西游记之真假美猴王",
   "date": "2026-12-05",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958143d65c26e387f07590c0bd7a56a9dc.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1525868,
-  "name": "八仙！",
-  "date": "2026-07-18",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b777e14dc8beb24efa367ca77fadc00.jpg?imageMogr2/quality/80",
+  "wish": 19496,
   "released": true
  },
  {
@@ -123,55 +116,15 @@
   "name": "悲伤逆流成河",
   "date": "2026-11-27",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c5beb818dd477e1b13eb585eee2d2e.jpg?imageMogr2/quality/80",
+  "wish": 238515,
   "released": true
  },
  {
-  "id": 1489530,
-  "name": "火拼",
-  "date": "2026-12-05",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c1fa9a109c35be7473a20005c843d7.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1503101,
-  "name": "沙丘3",
-  "date": "2026-12-31",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586e8016e3bf88c73580e9f2c0e75e4a1.jpg?imageMogr2/quality/80",
-  "released": false
- },
- {
-  "id": 1563514,
-  "name": "心迷宫之三重罪",
-  "date": "2026-11-07",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c25cb81b24eb786266fa49e209cbb8.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1595625,
-  "name": "空枪",
-  "date": "2026-08-19",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf8d3e32fa46c735b4d294ad4ea03ec.jpeg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1825688,
-  "name": "蛛楼",
-  "date": "2026-12-04",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958144ea14d70483e796cf4cab528755a8.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1783319,
-  "name": "沧海琴声",
-  "date": "2026-12-12",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429581477e4a1bd6d1fae51d59773cfdecc2.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1515986,
-  "name": "指尖谋杀",
-  "date": "2026-11-28",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cc8b6e3ea401fae7d4d82d6a66d03f.jpg?imageMogr2/quality/80",
+  "id": 1545360,
+  "name": "奥德赛",
+  "date": "2026-08-14",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b7bf877e82bf4ea94b3f71a8b7fea1c.JPG?imageMogr2/quality/80",
+  "wish": 432755,
   "released": true
  },
  {
@@ -179,20 +132,31 @@
   "name": "沙丘2",
   "date": "2026-12-04",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a16e33d69ea4021c5abaad142c6e.png?imageMogr2/quality/80",
+  "wish": 244292,
   "released": true
  },
  {
-  "id": 1587931,
-  "name": "痴迷",
-  "date": "2026-07-24",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b78015c2ea403cbc5a590947f64d171.jpg?imageMogr2/quality/80",
+  "id": 1535847,
+  "name": "喜欢了你一整个青春",
+  "date": "2026-12-05",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c3e777e15d593b69ac363543a1003a.jpeg?imageMogr2/quality/80",
+  "wish": 21866,
   "released": true
  },
  {
-  "id": 1489685,
-  "name": "黑楼凶魂",
+  "id": 1825688,
+  "name": "蛛楼",
   "date": "2026-12-04",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958144ea77e8d3ea219bacef98dbe0d07c.jpg?imageMogr2/quality/80",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958144ea14d70483e796cf4cab528755a8.jpg?imageMogr2/quality/80",
+  "wish": 7613,
+  "released": true
+ },
+ {
+  "id": 1783319,
+  "name": "沧海琴声",
+  "date": "2026-12-12",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429581477e4a1bd6d1fae51d59773cfdecc2.jpg?imageMogr2/quality/80",
+  "wish": 5269,
   "released": true
  },
  {
@@ -200,167 +164,15 @@
   "name": "目击者约瑟芬",
   "date": "2026-12-04",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958145298d325cbc735fd0ddf677fb26c6.png?imageMogr2/quality/80",
+  "wish": 5717,
   "released": true
  },
  {
-  "id": 1164582,
-  "name": "沙丘",
-  "date": "2026-11-27",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a16e34ea9e327b6b38781656d2e3.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1640476,
-  "name": "生日快乐",
-  "date": "2026-10-23",
-  "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429589a5c25c25be73f6700627bd1b481a2a.jpg?imageMogr2/thumbnail/2500x2500%3E",
-  "released": true
- },
- {
-  "id": 1850640,
-  "name": "灰耳朵也是勇士",
-  "date": "2026-12-12",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429581425c15d1fae77e1a4d1fc6fbb9e939.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1875806,
-  "name": "雨季诗章",
-  "date": "2026-12-16",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d3e32b7868d3e3ee23394ed36454.png?imageMogr2/quality/80",
-  "released": false
- },
- {
-  "id": 1335906,
-  "name": "请不走的门神",
-  "date": "2026-12-05",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295814fcf9a13de26b1b079fe46e2411f14.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1508224,
-  "name": "编个丈夫",
-  "date": "2026-12-05",
-  "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429585c8b09a1c735d81823108e183b1fc58.jpg?imageMogr2/thumbnail/2500x2500%3E",
-  "released": true
- },
- {
-  "id": 1528975,
-  "name": "小猪佩奇·完美假期",
-  "date": "2026-10-01",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586eb786e36cb49fd160d51350595b0f4.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1608027,
-  "name": "小羊肖恩3：怪兽来袭",
-  "date": "2026-10-24",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cfcfc8b09c325cba2718f6e6a6d9ac.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1533022,
-  "name": "红衣新娘",
-  "date": "2026-12-07",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958149a1b8193b6d8a1dae616f499767dc.JPG?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1683420,
-  "name": "倒“忌”时",
-  "date": "2026-12-18",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d3e324a184948d6b110a68ea90f9.jpg?imageMogr2/quality/80",
-  "released": false
- },
- {
-  "id": 1374350,
-  "name": "试探",
-  "date": "2026-11-21",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a14a13d6993b62951b5dd37f528f.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 246966,
-  "name": "疾速追杀",
-  "date": "2026-10-30",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c5295c2e3273f67efa701014bd6ec9.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1528455,
-  "name": "我的身后是祖国",
-  "date": "2026-11-25",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c5c2e3272a909c39148d3cfa279270.png?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1545588,
-  "name": "四渡",
-  "date": "2026-06-26",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295825e324a1f87b4a18b147a6c45ae49b2.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1863222,
-  "name": "金哲",
-  "date": "2026-11-20",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c15d3cb6cb43d69947ded38fe1aebe.jpeg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1365174,
-  "name": "密档",
-  "date": "2026-08-28",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589a5c214d1fae78b1966cd91f2e7dce7.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1519937,
-  "name": "三国第一部：争洛阳",
-  "date": "2026-10-17",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586ebf86e377e13d69e0509caaac24dec.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1502289,
-  "name": "我们仅有一次的人生",
+  "id": 1563514,
+  "name": "心迷宫之三重罪",
   "date": "2026-11-07",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586ef87051d8181faedf4adce8f7e1a35.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1365977,
-  "name": "无可替代的你",
-  "date": "2026-11-11",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586e4946e3d8a101e8dac84cb1d3a6591.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1492796,
-  "name": "时间里的爱人",
-  "date": "2026-11-28",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586ec8bea4f87b9a13ed5a5f60d1e367e.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1413048,
-  "name": "蔓延",
-  "date": "2026-12-04",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d314d5b288b0743d5b3d1df44ac5.png?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1501820,
-  "name": "师生",
-  "date": "2026-12-18",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958143d6e323cbcb24eee5df83b61373a3.jpg?imageMogr2/quality/80",
-  "released": false
- },
- {
-  "id": 642857,
-  "name": "脸庞，村庄",
-  "date": "2017-06-28",
-  "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429586e3e75c21fae4ea9f7ac58a64acf437.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c25cb81b24eb786266fa49e209cbb8.jpg?imageMogr2/quality/80",
+  "wish": 22870,
   "released": true
  },
  {
@@ -368,6 +180,247 @@
   "name": "海上钢琴师",
   "date": "2026-11-13",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c9a18d325ce3de280fb627b054e1f0.png?imageMogr2/quality/80",
+  "wish": 163330,
+  "released": true
+ },
+ {
+  "id": 1595625,
+  "name": "空枪",
+  "date": "2026-08-19",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf8d3e32fa46c735b4d294ad4ea03ec.jpeg?imageMogr2/quality/80",
+  "wish": 160008,
+  "released": true
+ },
+ {
+  "id": 1489530,
+  "name": "火拼",
+  "date": "2026-12-05",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c1fa9a109c35be7473a20005c843d7.jpg?imageMogr2/quality/80",
+  "wish": 4113,
+  "released": true
+ },
+ {
+  "id": 1508224,
+  "name": "编个丈夫",
+  "date": "2026-12-05",
+  "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429585c8b09a1c735d81823108e183b1fc58.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 2304,
+  "released": true
+ },
+ {
+  "id": 1515986,
+  "name": "指尖谋杀",
+  "date": "2026-11-28",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cc8b6e3ea401fae7d4d82d6a66d03f.jpg?imageMogr2/quality/80",
+  "wish": 3596,
+  "released": true
+ },
+ {
+  "id": 1525868,
+  "name": "八仙！",
+  "date": "2026-07-18",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b777e14dc8beb24efa367ca77fadc00.jpg?imageMogr2/quality/80",
+  "wish": 243829,
+  "released": true
+ },
+ {
+  "id": 1587931,
+  "name": "痴迷",
+  "date": "2026-07-24",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b78015c2ea403cbc5a590947f64d171.jpg?imageMogr2/quality/80",
+  "wish": 92649,
+  "released": true
+ },
+ {
+  "id": 1489685,
+  "name": "黑楼凶魂",
+  "date": "2026-12-04",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958144ea77e8d3ea219bacef98dbe0d07c.jpg?imageMogr2/quality/80",
+  "wish": 4650,
+  "released": true
+ },
+ {
+  "id": 1164582,
+  "name": "沙丘",
+  "date": "2026-11-27",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a16e34ea9e327b6b38781656d2e3.jpg?imageMogr2/quality/80",
+  "wish": 295912,
+  "released": true
+ },
+ {
+  "id": 1519937,
+  "name": "三国第一部：争洛阳",
+  "date": "2026-10-17",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586ebf86e377e13d69e0509caaac24dec.jpg?imageMogr2/quality/80",
+  "wish": 77557,
+  "released": true
+ },
+ {
+  "id": 1640476,
+  "name": "生日快乐",
+  "date": "2026-10-23",
+  "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429589a5c25c25be73f6700627bd1b481a2a.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 7992,
+  "released": true
+ },
+ {
+  "id": 1503101,
+  "name": "沙丘3",
+  "date": "2026-12-31",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586e8016e3bf88c73580e9f2c0e75e4a1.jpg?imageMogr2/quality/80",
+  "wish": 169626,
+  "released": false
+ },
+ {
+  "id": 1850640,
+  "name": "灰耳朵也是勇士",
+  "date": "2026-12-12",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429581425c15d1fae77e1a4d1fc6fbb9e939.jpg?imageMogr2/quality/80",
+  "wish": 1342,
+  "released": true
+ },
+ {
+  "id": 1875806,
+  "name": "雨季诗章",
+  "date": "2026-12-16",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d3e32b7868d3e3ee23394ed36454.png?imageMogr2/quality/80",
+  "wish": 81,
+  "released": false
+ },
+ {
+  "id": 1335906,
+  "name": "请不走的门神",
+  "date": "2026-12-05",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295814fcf9a13de26b1b079fe46e2411f14.jpg?imageMogr2/quality/80",
+  "wish": 3945,
+  "released": true
+ },
+ {
+  "id": 1528975,
+  "name": "小猪佩奇·完美假期",
+  "date": "2026-10-01",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586eb786e36cb49fd160d51350595b0f4.jpg?imageMogr2/quality/80",
+  "wish": 100419,
+  "released": true
+ },
+ {
+  "id": 1608027,
+  "name": "小羊肖恩3：怪兽来袭",
+  "date": "2026-10-24",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cfcfc8b09c325cba2718f6e6a6d9ac.jpg?imageMogr2/quality/80",
+  "wish": 20213,
+  "released": true
+ },
+ {
+  "id": 1533022,
+  "name": "红衣新娘",
+  "date": "2026-12-07",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958149a1b8193b6d8a1dae616f499767dc.JPG?imageMogr2/quality/80",
+  "wish": 2813,
+  "released": true
+ },
+ {
+  "id": 1683420,
+  "name": "倒“忌”时",
+  "date": "2026-12-18",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d3e324a184948d6b110a68ea90f9.jpg?imageMogr2/quality/80",
+  "wish": 2712,
+  "released": false
+ },
+ {
+  "id": 1374350,
+  "name": "试探",
+  "date": "2026-11-21",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a14a13d6993b62951b5dd37f528f.jpg?imageMogr2/quality/80",
+  "wish": 13272,
+  "released": true
+ },
+ {
+  "id": 246966,
+  "name": "疾速追杀",
+  "date": "2026-10-30",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c5295c2e3273f67efa701014bd6ec9.jpg?imageMogr2/quality/80",
+  "wish": 54817,
+  "released": true
+ },
+ {
+  "id": 1528455,
+  "name": "我的身后是祖国",
+  "date": "2026-11-25",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c5c2e3272a909c39148d3cfa279270.png?imageMogr2/quality/80",
+  "wish": 3464,
+  "released": true
+ },
+ {
+  "id": 1545588,
+  "name": "四渡",
+  "date": "2026-06-26",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295825e324a1f87b4a18b147a6c45ae49b2.jpg?imageMogr2/quality/80",
+  "wish": 124488,
+  "released": true
+ },
+ {
+  "id": 1863222,
+  "name": "金哲",
+  "date": "2026-11-20",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c15d3cb6cb43d69947ded38fe1aebe.jpeg?imageMogr2/quality/80",
+  "wish": 4106,
+  "released": true
+ },
+ {
+  "id": 1365174,
+  "name": "密档",
+  "date": "2026-08-28",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589a5c214d1fae78b1966cd91f2e7dce7.jpg?imageMogr2/quality/80",
+  "wish": 5756,
+  "released": true
+ },
+ {
+  "id": 1502289,
+  "name": "我们仅有一次的人生",
+  "date": "2026-11-07",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586ef87051d8181faedf4adce8f7e1a35.jpg?imageMogr2/quality/80",
+  "wish": 35920,
+  "released": true
+ },
+ {
+  "id": 1365977,
+  "name": "无可替代的你",
+  "date": "2026-11-11",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586e4946e3d8a101e8dac84cb1d3a6591.jpg?imageMogr2/quality/80",
+  "wish": 41415,
+  "released": true
+ },
+ {
+  "id": 1492796,
+  "name": "时间里的爱人",
+  "date": "2026-11-28",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586ec8bea4f87b9a13ed5a5f60d1e367e.jpg?imageMogr2/quality/80",
+  "wish": 7970,
+  "released": true
+ },
+ {
+  "id": 1413048,
+  "name": "蔓延",
+  "date": "2026-12-04",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d314d5b288b0743d5b3d1df44ac5.png?imageMogr2/quality/80",
+  "wish": 6273,
+  "released": true
+ },
+ {
+  "id": 1501820,
+  "name": "师生",
+  "date": "2026-12-18",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958143d6e323cbcb24eee5df83b61373a3.jpg?imageMogr2/quality/80",
+  "wish": 1346,
+  "released": false
+ },
+ {
+  "id": 642857,
+  "name": "脸庞，村庄",
+  "date": "2017-06-28",
+  "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429586e3e75c21fae4ea9f7ac58a64acf437.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 604,
   "released": true
  },
  {
@@ -375,6 +428,7 @@
   "name": "我没错！",
   "date": "2026-11-14",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585ce328d3fa46494861fd65da12b2166.jpg?imageMogr2/quality/80",
+  "wish": 13324,
   "released": true
  },
  {
@@ -382,6 +436,7 @@
   "name": "霹雳英雄：素还真",
   "date": "2026-11-20",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c15d051f87b9fd150d03420f6edeb9.jpg?imageMogr2/quality/80",
+  "wish": 6929,
   "released": true
  },
  {
@@ -389,6 +444,7 @@
   "name": "七犬特攻·沙漠惊天",
   "date": "2026-11-28",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c1fa5c23d6982bf492036b0ca32f54.jpg?imageMogr2/quality/80",
+  "wish": 467,
   "released": true
  },
  {
@@ -396,6 +452,7 @@
   "name": "英雄本色 4K",
   "date": "1986-08-02",
   "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429586ef87ea425cb15d51bc3b3b2ad7a550.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 563,
   "released": true
  },
  {
@@ -403,6 +460,7 @@
   "name": "臭小子你可以的",
   "date": "2026-12-18",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585ce328d3b8195b289a001bd7112d122.jpg?imageMogr2/quality/80",
+  "wish": 287,
   "released": false
  },
  {
@@ -410,6 +468,7 @@
   "name": "大漠孤鹰",
   "date": "2026-12-18",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cb816e33de24ea9f3c6886b1e01788.jpg?imageMogr2/quality/80",
+  "wish": 264,
   "released": false
  },
  {
@@ -417,6 +476,7 @@
   "name": "山中有虎",
   "date": "2026-12-18",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958143d6e32d818d81870e29c6132fc357.jpg?imageMogr2/quality/80",
+  "wish": 95,
   "released": false
  },
  {
@@ -424,6 +484,7 @@
   "name": "红衣女孩",
   "date": "2026-12-24",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429584e8b077e52943de226cc2b4ddf20c9d.jpg?imageMogr2/quality/80",
+  "wish": 1467,
   "released": false
  },
  {
@@ -431,6 +492,7 @@
   "name": "诡祭之宅",
   "date": "2026-12-24",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf15d77ed81877e12f8affaebd712f5.png?imageMogr2/quality/80",
+  "wish": 893,
   "released": false
  },
  {
@@ -438,6 +500,7 @@
   "name": "很久不见",
   "date": "2026-12-24",
   "poster": "https://p0.pipi.cn/mmdb/fb738633be151bd7c38ea3d49dc0a596790c6.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 426,
   "released": false
  },
  {
@@ -445,6 +508,7 @@
   "name": "赶灵",
   "date": "2026-12-24",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958145be8d36e38374cd9a4b12d347b11f.JPG?imageMogr2/quality/80",
+  "wish": 168,
   "released": false
  },
  {
@@ -452,6 +516,7 @@
   "name": "诡密室",
   "date": "2026-12-24",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c77e14d5be777e1a4a24ab706f7dc5.jpg?imageMogr2/quality/80",
+  "wish": 156,
   "released": false
  },
  {
@@ -459,6 +524,7 @@
   "name": "红衣新娘·子怨",
   "date": "2026-12-26",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf25ce323de280145a9c99c6c3c8b43.jpg?imageMogr2/quality/80",
+  "wish": 534,
   "released": false
  },
  {
@@ -466,6 +532,7 @@
   "name": "恰同学少年",
   "date": "2026-12-26",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295814ea44eab24e7f07c1b41938935254b.jpg?imageMogr2/quality/80",
+  "wish": 503,
   "released": false
  },
  {
@@ -473,6 +540,7 @@
   "name": "通灵惊魂",
   "date": "2026-12-30",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958145be14d78b1392a4e4b3230e96996e.JPG?imageMogr2/quality/80",
+  "wish": 3032,
   "released": false
  },
  {
@@ -480,6 +548,7 @@
   "name": "怨婴",
   "date": "2026-12-30",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bfc8b3cb01e89a136a2b1f93d59f8c4.jpg?imageMogr2/quality/80",
+  "wish": 195,
   "released": false
  },
  {
@@ -487,6 +556,7 @@
   "name": "无名之辈：意义非凡",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958146e33cbb819051116aacc3bae5dc13.jpg?imageMogr2/quality/80",
+  "wish": 127166,
   "released": false
  },
  {
@@ -494,6 +564,7 @@
   "name": "五月天 5525 大电影：昨日重现",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429581414d77e70486cb422c5d6eef394d0f.jpg?imageMogr2/quality/80",
+  "wish": 64962,
   "released": false
  },
  {
@@ -501,6 +572,7 @@
   "name": "活久久",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589ab819a15c295c29cc214b042e71093.jpg?imageMogr2/quality/80",
+  "wish": 52661,
   "released": false
  },
  {
@@ -508,6 +580,7 @@
   "name": "愤怒的小鸟3",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4946e38d3ef87b50943864d7d9646.jpg?imageMogr2/quality/80",
+  "wish": 16551,
   "released": false
  },
  {
@@ -515,6 +588,7 @@
   "name": "林冲：风雪山神庙",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d36e3fcf4ea4008f0f341db7208d.jpg?imageMogr2/quality/80",
+  "wish": 4581,
   "released": false
  },
  {
@@ -522,6 +596,7 @@
   "name": "血纸咒怨",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429586ef876e30511ac6c5883617ba9b1e37.jpeg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 3765,
   "released": false
  },
  {
@@ -529,6 +604,7 @@
   "name": "狼牙行动",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589ac8b77efa466e385be9787ceb57e26.jpg?imageMogr2/quality/80",
+  "wish": 3458,
   "released": false
  },
  {
@@ -536,6 +612,7 @@
   "name": "双面新娘",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586e7f077e4a1819bffb584027b3bdba8.jpg?imageMogr2/quality/80",
+  "wish": 2808,
   "released": false
  },
  {
@@ -543,6 +620,7 @@
   "name": "北平81号",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586e0510515be73f67d55bd65fed9d4c1.jpg?imageMogr2/quality/80",
+  "wish": 1897,
   "released": false
  },
  {
@@ -550,6 +628,7 @@
   "name": "孤墅迷影",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b7051e3209c33f6738ed2181ab6f3c4.jpg?imageMogr2/quality/80",
+  "wish": 954,
   "released": false
  },
  {
@@ -557,6 +636,7 @@
   "name": "红衣新娘·恶噬",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295825051ea4b786b8191ca4332ba0cfe59.jpg?imageMogr2/quality/80",
+  "wish": 934,
   "released": false
  },
  {
@@ -564,6 +644,7 @@
   "name": "骗我一辈子",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958144ea3d6b7860511e5b890acc9a45e0.jpg?imageMogr2/quality/80",
+  "wish": 639,
   "released": false
  },
  {
@@ -571,6 +652,7 @@
   "name": "喜欢，就跑不掉了",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c7f04a149485be78f76cf30967244c.jpg?imageMogr2/quality/80",
+  "wish": 243,
   "released": false
  },
  {
@@ -578,6 +660,7 @@
   "name": "半夜别进封门村",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c7f0ea48d3e4ea9a7ef3cb99470722.png?imageMogr2/quality/80",
+  "wish": 90,
   "released": false
  },
  {
@@ -585,6 +668,7 @@
   "name": "花谢花又开",
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cb816e36e385294d2cd1bb036d143f.png?imageMogr2/quality/80",
+  "wish": 64,
   "released": false
  },
  {
@@ -592,6 +676,7 @@
   "name": "和爷的麻将",
   "date": "2027-01-01",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d315d09c3fcf4b1566db6b352e75.png?imageMogr2/quality/80",
+  "wish": 38,
   "released": false
  },
  {
@@ -599,6 +684,7 @@
   "name": "酒店404惊魂",
   "date": "2027-01-08",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295814bf8ea477e13de2c807f5c6e411d2f.jpg?imageMogr2/quality/80",
+  "wish": 11848,
   "released": false
  },
  {
@@ -606,6 +692,7 @@
   "name": "明天，会更好",
   "date": "2027-01-08",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c5be05172a9d818b93ebff0515b93e.jpg?imageMogr2/quality/80",
+  "wish": 1058,
   "released": false
  },
  {
@@ -613,6 +700,7 @@
   "name": "勇敢者游戏3：失控世界",
   "date": "2027-01-09",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958146e314db786ea40eee9e2bed20d669.jpg?imageMogr2/quality/80",
+  "wish": 48969,
   "released": false
  },
  {
@@ -620,6 +708,7 @@
   "name": "怨宅",
   "date": "2027-01-15",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c1fa14d5b28c735c4f46cdf38961ae.jpg?imageMogr2/quality/80",
+  "wish": 8172,
   "released": false
  },
  {
@@ -627,6 +716,7 @@
   "name": "少年歌行",
   "date": "2027-01-15",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958149a14a13d693cbc4b57bd6bbad5ada.jpg?imageMogr2/quality/80",
+  "wish": 2525,
   "released": false
  },
  {
@@ -634,6 +724,7 @@
   "name": "肆条",
   "date": "2027-01-15",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b7e328d33f67fcf4e09827d987eddc4.jpg?imageMogr2/quality/80",
+  "wish": 937,
   "released": false
  },
  {
@@ -641,6 +732,7 @@
   "name": "通灵诅咒",
   "date": "2027-01-15",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cb818d34ea94a184a96c6895cb6097.jpg?imageMogr2/quality/80",
+  "wish": 144,
   "released": false
  },
  {
@@ -648,6 +740,7 @@
   "name": "奇迹男孩",
   "date": "2027-01-16",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295814bf85c23e79ce6316dd29818662580.jpg?imageMogr2/quality/80",
+  "wish": 109704,
   "released": false
  },
  {
@@ -655,6 +748,7 @@
   "name": "我们的太空",
   "date": "2027-01-19",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295814fcf8d35b28b24e531c636f8c21653.jpg?imageMogr2/quality/80",
+  "wish": 185,
   "released": false
  },
  {
@@ -662,6 +756,7 @@
   "name": "影子新娘",
   "date": "2027-01-22",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589a3e714d5b28ac6c8b2dccaf8e26e69.jpg?imageMogr2/quality/80",
+  "wish": 501,
   "released": false
  },
  {
@@ -669,6 +764,7 @@
   "name": "凶宅怪谈",
   "date": "2027-01-23",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b7b7805114dc529480af9c96ec17e33.jpg?imageMogr2/quality/80",
+  "wish": 5232,
   "released": false
  },
  {
@@ -676,6 +772,7 @@
   "name": "一双绣球草鞋",
   "date": "2027-01-26",
   "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e42958143d65c278b1d8a139421095bfbbc3f.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 59,
   "released": false
  },
  {
@@ -683,6 +780,7 @@
   "name": "午夜哭声",
   "date": "2027-02-04",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c051f876b1b3e794da760de2ae2bd0.jpg?imageMogr2/quality/80",
+  "wish": 1243,
   "released": false
  },
  {
@@ -690,6 +788,7 @@
   "name": "流浪地球3",
   "date": "2027-02-06",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958149a114dbf8882bfd6de9dabb4f1972.jpg?imageMogr2/quality/80",
+  "wish": 824222,
   "released": false
  },
  {
@@ -697,6 +796,7 @@
   "name": "三更回魂",
   "date": "2027-02-14",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958145c214d8dd43de26512e4ef51eba9a.jpg?imageMogr2/quality/80",
+  "wish": 18,
   "released": false
  },
  {
@@ -704,6 +804,7 @@
   "name": "午夜招魂",
   "date": "2027-03-05",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c77ee32c8bebf8805a3578db91db58.jpg?imageMogr2/quality/80",
+  "wish": 13307,
   "released": false
  },
  {
@@ -711,6 +812,7 @@
   "name": "河的女儿",
   "date": "2027-03-08",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586e77e6e3d8a10511a8a792a46b98f81.png?imageMogr2/quality/80",
+  "wish": 569,
   "released": false
  },
  {
@@ -718,6 +820,7 @@
   "name": "五月天 5525 大电影：飞向未来",
   "date": "2027-03-27",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958144ea6e3e327b78674da3cba3d24327.jpg?imageMogr2/quality/80",
+  "wish": 12094,
   "released": false
  },
  {
@@ -725,6 +828,7 @@
   "name": "永嘉太守谢灵运",
   "date": "2027-03-27",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586e77e05125cb5b28bd467d17a41887a.jpg?imageMogr2/quality/80",
+  "wish": 9,
   "released": false
  },
  {
@@ -732,6 +836,7 @@
   "name": "红嫁衣·绣花鞋",
   "date": "2027-04-05",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bfea43cbf87b15d5ce28d9c6f70710a.png?imageMogr2/quality/80",
+  "wish": 287,
   "released": false
  },
  {
@@ -739,6 +844,7 @@
   "name": "红煞新娘",
   "date": "2027-04-05",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bfc8b15d01e8ac6c8282c3a300b8dbf.jpg?imageMogr2/quality/80",
+  "wish": 118,
   "released": false
  },
  {
@@ -746,6 +852,7 @@
   "name": "怖偶之家",
   "date": "2027-04-05",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c05114db786ea400e34837b87ef8a7.jpg?imageMogr2/quality/80",
+  "wish": 32,
   "released": false
  },
  {
@@ -753,6 +860,7 @@
   "name": "不可逾越",
   "date": "2027-04-17",
   "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e42958143d66e33cbc14dc353f53df722285d.jpeg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 2996,
   "released": false
  },
  {
@@ -760,6 +868,7 @@
   "name": "头七·惊魂",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589abf877e19bf4948f198268af373d99.jpg?imageMogr2/quality/80",
+  "wish": 190,
   "released": false
  },
  {
@@ -767,6 +876,7 @@
   "name": "韩城赵字号",
   "date": "2027-05-01",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf9a1c8b8014801498898a148acbe55.jpeg?imageMogr2/quality/80",
+  "wish": 129,
   "released": false
  },
  {
@@ -774,6 +884,7 @@
   "name": "当幸福来敲门",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958145293cb01e814dcfdd3ad817beb00b.png?imageMogr2/quality/80",
+  "wish": 581,
   "released": false
  },
  {
@@ -781,6 +892,7 @@
   "name": "追逐雨后的彩虹",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf77e6e378b15294abc6eb9bc8cf9cc.jpg?imageMogr2/quality/80",
+  "wish": 518,
   "released": false
  },
  {
@@ -788,6 +900,7 @@
   "name": "逆锋",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bfea4b816e388dd461adbc63e901cea.jpg?imageMogr2/quality/80",
+  "wish": 287,
   "released": false
  },
  {
@@ -795,6 +908,7 @@
   "name": "古宅惊魂",
   "date": "2027-08-16",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf1fa9a125ce25ce43cc516c0079183.png?imageMogr2/quality/80",
+  "wish": 84,
   "released": false
  },
  {
@@ -802,6 +916,7 @@
   "name": "旧宅惊魂",
   "date": "2027-08-16",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585ce325c23f671fae63ea1937fd998b7.jpg?imageMogr2/quality/80",
+  "wish": 16,
   "released": false
  },
  {
@@ -809,6 +924,7 @@
   "name": "恐怖直播",
   "date": "2027-10-31",
   "poster": "https://p0.pipi.cn/basicdata/54ecdedd53751bbe2a1789007e933f436ceb5.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 18486,
   "released": false
  },
  {
@@ -816,6 +932,7 @@
   "name": "远行吧！少年",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c15dea4c735f87b642753c1e686f43.jpg?imageMogr2/quality/80",
+  "wish": 67,
   "released": false
  },
  {
@@ -823,6 +940,7 @@
   "name": "蜡笔小新：灼热的春日部舞者们",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa3345cb780518dd4b8197d5f5f8f97aa6b2.jpg?imageMogr2/quality/80",
+  "wish": 273752,
   "released": false
  },
  {
@@ -830,6 +948,7 @@
   "name": "千金不换",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429584e8b0f8777e119bfec7c91eb551b9fc.jpg?imageMogr2/quality/80",
+  "wish": 176011,
   "released": false
  },
  {
@@ -837,6 +956,7 @@
   "name": "蛮荒禁地",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295825051e3277e15b280a38dd8f891d361.jpg?imageMogr2/quality/80",
+  "wish": 166239,
   "released": false
  },
  {
@@ -844,6 +964,7 @@
   "name": "名侦探柯南：计时引爆摩天楼",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa3345c4ea5c277e1a2195a1e672b36258a7.jpg?imageMogr2/quality/80",
+  "wish": 136385,
   "released": false
  },
  {
@@ -851,6 +972,7 @@
   "name": "澎湖海战",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf1fa051ea406cb4ce6981037e6f250.jpg?imageMogr2/quality/80",
+  "wish": 108075,
   "released": false
  },
  {
@@ -858,6 +980,7 @@
   "name": "火星计划",
   "date": "",
   "poster": "https://p0.pipi.cn/basicdata/54ecdedd5375bf8d33cf3ed970056d555e0be.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 63064,
   "released": false
  },
  {
@@ -865,6 +988,7 @@
   "name": "为我的心动买单",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585bea477eea4078b1d98746fa9171f15.jpg?imageMogr2/quality/80",
+  "wish": 46557,
   "released": false
  },
  {
@@ -872,6 +996,7 @@
   "name": "谎言之躯",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa3346eb8114d7f0709c3d5e0c83aa038cc5.jpg?imageMogr2/quality/80",
+  "wish": 35245,
   "released": false
  },
  {
@@ -879,6 +1004,7 @@
   "name": "转念花开",
   "date": "",
   "poster": "https://p0.pipi.cn/mmdb/fb738651ecd2ff339ef0ee5ba4043ce0698f7.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 31095,
   "released": false
  },
  {
@@ -886,6 +1012,7 @@
   "name": "大圣崛起",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b76e38d377e1ea40b40a3ce305cfffd.jpg?imageMogr2/quality/80",
+  "wish": 31065,
   "released": false
  },
  {
@@ -893,6 +1020,7 @@
   "name": "白衣逆行者",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586e05105114dcfcf482da8e5f3590b03.jpg?imageMogr2/quality/80",
+  "wish": 29334,
   "released": false
  },
  {
@@ -900,6 +1028,7 @@
   "name": "好好的",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585b77ef873e7925cea1d2a6d12a1e4e7.jpg?imageMogr2/quality/80",
+  "wish": 28831,
   "released": false
  },
  {
@@ -907,6 +1036,7 @@
   "name": "初吻",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa334145290514ea9bf88d056f545d811dda.jpg?imageMogr2/quality/80",
+  "wish": 26027,
   "released": false
  },
  {
@@ -914,6 +1044,7 @@
   "name": "8号出口",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa3345c14d6e315d5160dda34abea73841c2.jpg?imageMogr2/quality/80",
+  "wish": 24989,
   "released": false
  },
  {
@@ -921,6 +1052,7 @@
   "name": "心犬相随",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958251faea45b2825cb98631a87d7b547d.jpg?imageMogr2/quality/80",
+  "wish": 23042,
   "released": false
  },
  {
@@ -928,6 +1060,7 @@
   "name": "我是霸王龙2：无敌霸王龙",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa3345b1fa9a125ce3e791d126fdf1468ba2.jpg?imageMogr2/quality/80",
+  "wish": 22718,
   "released": false
  },
  {
@@ -935,6 +1068,7 @@
   "name": "沙海之门",
   "date": "",
   "poster": "https://p0.pipi.cn/mmdb/54ecde710fa51be5bc92350cacc5471f19a29.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 19569,
   "released": false
  },
  {
@@ -942,6 +1076,7 @@
   "name": "1840",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429583d0519a109c3f87b4d4a8963c788fcd.jpg?imageMogr2/quality/80",
+  "wish": 16943,
   "released": false
  },
  {
@@ -949,6 +1084,7 @@
   "name": "以父亲之名",
   "date": "",
   "poster": "https://p0.pipi.cn/mmdb/54ecde0206d0fa2c95f0eeb8f0e4db8fa93d8.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 13455,
   "released": false
  },
  {
@@ -956,6 +1092,7 @@
   "name": "如意饭店",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/0fa3343d3d6c8b82bf4a18c1359b5f505ea49.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 12255,
   "released": false
  },
  {
@@ -963,6 +1100,7 @@
   "name": "昨日青春",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa3345c14d4a13d6914dcca1ee5c1d194747.jpg?imageMogr2/quality/80",
+  "wish": 11248,
   "released": false
  },
  {
@@ -970,6 +1108,7 @@
   "name": "入型入格",
   "date": "",
   "poster": "https://p0.pipi.cn/mmdb/fb7386922ff2ff87a9d2360d9e0e9b9695186.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 10548,
   "released": false
  },
  {
@@ -977,6 +1116,7 @@
   "name": "X的故事",
   "date": "",
   "poster": "https://p0.pipi.cn/mmdb/54ecde9a2ff51bbe12030c90cb2ba3c8f2d46.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 9677,
   "released": false
  },
  {
@@ -984,6 +1124,7 @@
   "name": "哀牢山禁地",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa334149a114d01e84a18caf524c40a79f20.jpg?imageMogr2/quality/80",
+  "wish": 9221,
   "released": false
  },
  {
@@ -991,6 +1132,7 @@
   "name": "旺铺开业指南",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295825051529d818e327ede27ac3846e62e.jpg?imageMogr2/quality/80",
+  "wish": 8958,
   "released": false
  },
  {
@@ -998,6 +1140,7 @@
   "name": "复仇公主斯嘉丽",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa3345c051e3293b678b1da34abea7353c0d.jpg?imageMogr2/quality/80",
+  "wish": 7225,
   "released": false
  },
  {
@@ -1005,6 +1148,7 @@
   "name": "偷偷喜欢你",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf8d35c2b24e49482ae1aef18dd207d.jpg?imageMogr2/quality/80",
+  "wish": 6994,
   "released": false
  },
  {
@@ -1012,6 +1156,7 @@
   "name": "爸爸，让我再爱你一次",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa334258b04a193b6b81914b46a5445d43b5.jpg?imageMogr2/quality/80",
+  "wish": 6855,
   "released": false
  },
  {
@@ -1019,6 +1164,7 @@
   "name": "野象小姐",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/cdf05c143e75c201e8374c024255b39607a7f.jpg?imageMogr2/quality/80",
+  "wish": 5485,
   "released": false
  },
  {
@@ -1026,6 +1172,7 @@
   "name": "开端之送不到的快递",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429583d15d9a184578dd464aced5d735ca04.jpeg?imageMogr2/quality/80",
+  "wish": 4795,
   "released": false
  },
  {
@@ -1033,6 +1180,7 @@
   "name": "纸盒藏迷",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585b4948d36cb4160db3e56dc6d39b5b3.jpg?imageMogr2/quality/80",
+  "wish": 4457,
   "released": false
  },
  {
@@ -1040,6 +1188,7 @@
   "name": "梁祝·化蝶",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589a5be14d8d3e5b2847e2f03177ff935.jpeg?imageMogr2/quality/80",
+  "wish": 4117,
   "released": false
  },
  {
@@ -1047,6 +1196,7 @@
   "name": "消失的金凤娜",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c77e5c2ce630511aa9a9c1672415f0.jpg?imageMogr2/quality/80",
+  "wish": 4096,
   "released": false
  },
  {
@@ -1054,6 +1204,7 @@
   "name": "守灵2",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b74ea77e77e1bf88e29135a5d028839.jpg?imageMogr2/quality/80",
+  "wish": 3740,
   "released": false
  },
  {
@@ -1061,6 +1212,7 @@
   "name": "开个玩笑",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958255be5c293b614dc291cbad5be5f8cd.jpg?imageMogr2/quality/80",
+  "wish": 3227,
   "released": false
  },
  {
@@ -1068,6 +1220,7 @@
   "name": "过往人生",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa3345c5298d31faec8bedd73024d0ebcedc.jpg?imageMogr2/quality/80",
+  "wish": 3138,
   "released": false
  },
  {
@@ -1075,6 +1228,7 @@
   "name": "躺平俱乐部",
   "date": "",
   "poster": "https://p0.pipi.cn/mmdb/54ecde027e1ddd5bf1af33d10b2b060a75ac3.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 1317,
   "released": false
  },
  {
@@ -1082,6 +1236,7 @@
   "name": "呼吸",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa3345c14d051e327ce63ab600defa2c7ec3.jpg?imageMogr2/quality/80",
+  "wish": 1053,
   "released": false
  },
  {
@@ -1089,6 +1244,7 @@
   "name": "戴高乐之战：我写下你的名字",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958143d6ea415d5051151298083e6ab68b.jpg?imageMogr2/quality/80",
+  "wish": 961,
   "released": false
  },
  {
@@ -1096,6 +1252,7 @@
   "name": "烈刃",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c5c24a13de2bf8859bdedf9c4a4bf8.png?imageMogr2/quality/80",
+  "wish": 856,
   "released": false
  },
  {
@@ -1103,6 +1260,7 @@
   "name": "护你周全",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa33414d8a77efcf46b1b938e4cdf4f6d41a.jpg?imageMogr2/quality/80",
+  "wish": 753,
   "released": false
  },
  {
@@ -1110,6 +1268,7 @@
   "name": "恐爱",
   "date": "",
   "poster": "https://p0.pipi.cn/basicdata/54ecde33f2a5bf230fecd88abe3b17be4726b.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 330,
   "released": false
  },
  {
@@ -1117,6 +1276,7 @@
   "name": "殇局",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa334254a16e33d696b1bd5e0c83aa045c3a.jpg?imageMogr2/quality/80",
+  "wish": 254,
   "released": false
  },
  {
@@ -1124,6 +1284,7 @@
   "name": "念念不相忘",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585b4945c2529477e1579756ca94dadb9.jpg?imageMogr2/quality/80",
+  "wish": 241,
   "released": false
  },
  {
@@ -1131,6 +1292,7 @@
   "name": "正道非盗",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf77e5c2b24e7048e117818209e1b51.jpg?imageMogr2/quality/80",
+  "wish": 228,
   "released": false
  },
  {
@@ -1138,6 +1300,7 @@
   "name": "看不见的小孩2",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c0510511fae78b1396e92eb00516fd.jpg?imageMogr2/quality/80",
+  "wish": 103,
   "released": false
  },
  {
@@ -1145,6 +1308,7 @@
   "name": "诡三惊",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa334b714df8715d58dd47344e76cd316957.jpg?imageMogr2/quality/80",
+  "wish": 45,
   "released": false
  },
  {
@@ -1152,6 +1316,7 @@
   "name": "一人之下·绵山血战",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b71fa8d37f07fa465870309c39d89c4.jpeg?imageMogr2/quality/80",
+  "wish": 33526,
   "released": false
  },
  {
@@ -1159,6 +1324,7 @@
   "name": "暮光之城（20周年重逢版）",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c7f0fcfac6c77e140c744c850cd56b.jpg?imageMogr2/quality/80",
+  "wish": 33514,
   "released": false
  },
  {
@@ -1166,6 +1332,7 @@
   "name": "熊出没·我们",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295814529e326e38c8bedb0b7c8dcb8029e.jpg?imageMogr2/quality/80",
+  "wish": 29167,
   "released": false
  },
  {
@@ -1173,6 +1340,7 @@
   "name": "狠家伙",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958250516e315d56e38912ec0998c736ca.jpg?imageMogr2/quality/80",
+  "wish": 19557,
   "released": false
  },
  {
@@ -1180,6 +1348,7 @@
   "name": "暮光之城：破晓（下）",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c7f0fcfce635be7837aa62408cce62.jpg?imageMogr2/quality/80",
+  "wish": 11681,
   "released": false
  },
  {
@@ -1187,6 +1356,7 @@
   "name": "暮光之城：破晓（上）",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c7f0fcfbd6d8d3ea7315abfb8e2f1d.jpg?imageMogr2/quality/80",
+  "wish": 7281,
   "released": false
  },
  {
@@ -1194,6 +1364,7 @@
   "name": "暮光之城：新月",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c7f0fcfac6c3d69ce894700300eb14.jpg?imageMogr2/quality/80",
+  "wish": 6007,
   "released": false
  },
  {
@@ -1201,6 +1372,7 @@
   "name": "暮光之城：月食",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c7f0fcfbd6d78b19c774c1c542f7c2.jpg?imageMogr2/quality/80",
+  "wish": 5447,
   "released": false
  },
  {
@@ -1208,6 +1380,7 @@
   "name": "新·驯龙高手2",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e42958145c29a1ce638dd48e67fed15e581e4.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "wish": 2651,
   "released": false
  },
  {
@@ -1215,6 +1388,7 @@
   "name": "如何大赚一笔",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cd8a4a1b81915d5a0bf5cb946e6848.jpg?imageMogr2/quality/80",
+  "wish": 2558,
   "released": false
  },
  {
@@ -1222,6 +1396,7 @@
   "name": "养蜂人2",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295814bf86e39a133cbc22add0d166d0888.jpg?imageMogr2/quality/80",
+  "wish": 2506,
   "released": false
  },
  {
@@ -1229,6 +1404,7 @@
   "name": "无名鼠辈",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429583d77ebf88dd482bfc626d557259e1bc.jpg?imageMogr2/quality/80",
+  "wish": 858,
   "released": false
  },
  {
@@ -1236,6 +1412,7 @@
   "name": "小题大作",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589a15d6e38d3e5c29b286cbe6009f478.jpg?imageMogr2/quality/80",
+  "wish": 735,
   "released": false
  },
  {
@@ -1243,6 +1420,7 @@
   "name": "101金库",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa334bfbf877e6b1bfcf4525db6bbf871d4c.png?imageMogr2/quality/80",
+  "wish": 698,
   "released": false
  },
  {
@@ -1250,6 +1428,7 @@
   "name": "猎鹰风暴",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589a05115d6e3877e1c402e5e0641c9d7.jpg?imageMogr2/quality/80",
+  "wish": 199,
   "released": false
  },
  {
@@ -1257,6 +1436,7 @@
   "name": "人逢喜事",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d314d78b172a90585a6519b81713.jpg?imageMogr2/quality/80",
+  "wish": 34,
   "released": false
  },
  {
@@ -1264,6 +1444,7 @@
   "name": "王者荣耀大电影",
   "date": "",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa3346e8b077e5b2893b6e8a9ec1684a9692.png?imageMogr2/quality/80",
+  "wish": 68039,
   "released": false
  }
 ]

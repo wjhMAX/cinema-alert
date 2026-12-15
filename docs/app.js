@@ -16,6 +16,7 @@ function button(label,fn,cls){
 }
 
 const paths={
+  filter:'M3 5h18l-7 8v6l-4 2v-8z',
   pin:'M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
   refresh:'M20 10a8 8 0 1 0-1 7M20 4v6h-6',
   search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
@@ -146,18 +147,80 @@ async function load(){
     revision=Array.from(new Uint8Array(hash),x=>x.toString(16).padStart(2,'0')).join('')
     $('hint').textContent=''
     $('add').disabled=false
+    $('filter').disabled=false
     render()
     gallery()
   }catch(e){$('hint').textContent='未能读取 GitHub 数据，请检查网络后刷新。'}
   finally{$('reload').disabled=false}
 }
 
-function groups(query){
+const prefKey='cinema-alert.upcoming.v1'
+const thresholds=new Map([[0,'不限'],[1000,'1000+'],[5000,'5000+'],[10000,'1万+'],[50000,'5万+'],[100000,'10万+']])
+const defaultPrefs=()=>({min:5000,dated:true,hidden:[]})
+let prefs=defaultPrefs(),draft
+try{
+  const p=JSON.parse(localStorage.getItem(prefKey))
+  if(p && thresholds.has(p.min) && typeof p.dated==='boolean' && Array.isArray(p.hidden))prefs=p
+}catch{}
+function savePrefs(next){
+  prefs=next
+  try{localStorage.setItem(prefKey,JSON.stringify(prefs))}catch{}
+  limit=18
+  gallery()
+}
+function monitored(f){
+  return rules.some(r=>normalize(r.movie)===normalize(f.name))
+}
+function upcoming(f,d=today()){
+  return f.date?f.date>d:!f.released
+}
+function includeFilm(f,p){
+  return monitored(f)||(!p.hidden.includes(f.id)&&(!p.dated||f.date)&&(!p.min||f.wish>=p.min))
+}
+function wishText(n){
+  if(!Number.isInteger(n))return '想看人数未知'
+  return (n>=10000?Math.floor(n/1000)/10+'万':n.toLocaleString('zh-CN'))+'人想看'
+}
+function updateFilter(){
+  $('thresholds').replaceChildren()
+  for(const [value,label] of thresholds){
+    const b=button(label,()=>{draft.min=value;updateFilter()})
+    b.setAttribute('aria-pressed',String(value===draft.min))
+    $('thresholds').append(b)
+  }
+  $('dated').checked=draft.dated
+  const hidden=films.filter(f=>draft.hidden.includes(f.id))
+  $('hiddenList').hidden=!hidden.length
+  $('hiddenTitle').textContent='已隐藏 '+hidden.length+' 部'
+  $('hiddenItems').replaceChildren()
+  for(const f of hidden){
+    const row=el('div','','flex')
+    row.append(el('span',f.name),button('恢复',()=>{
+      draft.hidden=draft.hidden.filter(id=>id!==f.id)
+      updateFilter()
+    }))
+    $('hiddenItems').append(row)
+  }
+  $('apply').textContent='查看 '+groups('',draft).soon.length+' 部'
+}
+$('filter').onclick=()=>{
+  draft={...prefs,hidden:[...prefs.hidden]}
+  $('hiddenList').open=false
+  updateFilter()
+  $('filters').showModal()
+}
+$('dated').onchange=()=>{draft.dated=$('dated').checked;updateFilter()}
+$('reset').onclick=()=>{draft=defaultPrefs();updateFilter()}
+$('cancelFilter').onclick=()=>$('filters').close()
+$('apply').onclick=()=>{
+  $('filters').close()
+  savePrefs(draft)
+}
+function groups(query,p=prefs){
   const d=today(),sets={now:[],soon:[]}
   for(const f of films){
-    const out=f.date?f.date<=d:f.released
-    if(out)sets.now.push({...f,rank:sets.now.length+1})
-    else sets.soon.push(f)
+    if(!upcoming(f,d))sets.now.push({...f,rank:sets.now.length+1})
+    else if(query||includeFilm(f,p))sets.soon.push(f)
   }
   sets.soon.sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'))
   for(const k in sets)sets[k]=sets[k].filter(f=>normalize(f.name).includes(normalize(query)))
@@ -166,6 +229,8 @@ function groups(query){
 function gallery(auto=false){
   const q=$('search').value.trim(),sets=groups(q)
   if(auto&&q&&!sets[category].length)category=sets.now.length?'now':'soon'
+  $('filter').hidden=category!=='soon'||!!q
+  $('filterLabel').textContent=prefs.min?'想看 '+thresholds.get(prefs.min):'筛选'
   for(const k of ['now','soon']){
     $(k).setAttribute('aria-pressed',String(category===k))
     $(k).replaceChildren(document.createTextNode(k==='soon'?'即将上映':'正在上映'),el('small',sets[k].length))
@@ -177,16 +242,21 @@ function gallery(auto=false){
     const tile=button('',()=>openForm(null,f),'tile')
     const image=poster(f,true)
     if(f.rank)image.append(el('b',String(f.rank).padStart(2,'0'),'rank'))
-    const selected=rules.some(r=>normalize(r.movie)===normalize(f.name))
+    const selected=monitored(f)
     const badge=el('span','',selected?'badge saved':'badge')
     badge.append(icon(selected?'bell':'plus'))
     image.append(badge)
-    tile.append(image,el('strong',f.name),el('small',release(f)))
+    tile.append(image,el('strong',f.name))
+    if(!f.rank)tile.append(el('span',wishText(f.wish),'wish'))
+    tile.append(el('small',release(f)))
     tile.title=f.name+' · 添加监控'
     grid.append(tile)
   }
   $('more').hidden=items.length<=limit
-  if(!items.length)grid.append(button(q?'手动添加「'+q+'」':'手动添加电影',()=>openForm(null,{name:q}),'empty'))
+  if(!items.length){
+    if(!q&&category==='soon'&&films.length)grid.append(button('没有符合条件的影片，调整筛选',()=>$('filter').click(),'empty'))
+    else grid.append(button(q?'手动添加「'+q+'」':'手动添加电影',()=>openForm(null,{name:q}),'empty'))
+  }
 }
 for(const k of ['now','soon'])$(k).onclick=()=>{category=k;limit=18;gallery()}
 $('search').oninput=()=>{limit=18;gallery(true)}
@@ -220,7 +290,17 @@ $('hall').onchange=()=>{
 }
 
 function showPreview(f){
-  $('preview').replaceChildren(preview(f),el('strong',f.name),el('small',release(f)))
+  const note=el('small',release(f))
+  if(Number.isInteger(f.wish))note.append(el('span',wishText(f.wish),'wish'))
+  $('preview').replaceChildren(preview(f),el('strong',f.name),note)
+  const hide=$('hideFilm')
+  hide.hidden=!!editing||!f.id||!upcoming(f)||monitored(f)
+  const hidden=prefs.hidden.includes(f.id)
+  hide.textContent=hidden?'恢复这部电影':'隐藏这部电影'
+  hide.onclick=()=>{
+    $('box').close()
+    savePrefs({...prefs,hidden:hidden?prefs.hidden.filter(id=>id!==f.id):[...prefs.hidden,f.id]})
+  }
 }
 function openForm(r,f){
   editing=r

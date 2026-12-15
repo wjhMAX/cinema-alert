@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101113">
 <title>放映信箱 · 天津</title>
-<link rel="stylesheet" href="cinema.css?v=3">
-<script defer src="app.js?v=3"></script>
+<link rel="stylesheet" href="cinema.css?v=4">
+<script defer src="app.js?v=4"></script>
 </head>
 <body>
 <header><div class="wrap flex">
@@ -23,7 +23,10 @@
     <div id="tabs" class="flex" role="group" aria-label="电影分类">
       <button id="now">正在上映</button><button id="soon" aria-pressed="true">即将上映</button>
     </div>
-    <label class="search" data-icon="search"><input id="search" type="search" placeholder="搜索电影" maxlength="100" autocomplete="off" aria-label="搜索电影"></label>
+    <div class="flex tools">
+      <label class="search" data-icon="search"><input id="search" type="search" placeholder="搜索全部电影" maxlength="100" autocomplete="off" aria-label="搜索电影"></label>
+      <button id="filter" data-icon="filter" aria-haspopup="dialog" disabled><span id="filterLabel">筛选</span></button>
+    </div>
   </div>
   <div id="films"></div>
   <button id="more" hidden>查看更多</button>
@@ -32,6 +35,15 @@
   <span data-icon="clock">每 5 分钟检查 · 每条仅提醒一次</span>
   <div><a href="https://script.google.com/home/executions">检查记录</a><a href="https://github.com/wjhMAX/cinema-alert/issues?q=is%3Aissue+sort%3Acreated-desc">提交记录</a><a href="https://github.com/wjhMAX/cinema-alert/actions/workflows/catalog.yml">更新片单</a></div>
 </footer>
+<dialog id="filters" aria-labelledby="filterTitle">
+  <div class="flex top"><h2 id="filterTitle">待映筛选</h2><button id="cancelFilter" class="icon" data-icon="x" aria-label="关闭筛选"></button></div>
+  <h3>想看人数</h3>
+  <div id="thresholds" role="group" aria-label="最低想看人数"></div>
+  <label class="flex dated"><input type="checkbox" id="dated">隐藏未定档影片</label>
+  <details id="hiddenList"><summary id="hiddenTitle"></summary><div id="hiddenItems"></div></details>
+  <small>已监控影片始终保留，搜索不受限制。</small>
+  <div class="flex filterActions"><button id="reset">恢复默认</button><button id="apply" class="primary"></button></div>
+</dialog>
 <dialog id="box" aria-labelledby="title">
   <div class="flex top"><h2 id="title">添加监控</h2><button id="close" class="icon" aria-label="关闭" data-icon="x"></button></div>
   <form id="form">
@@ -48,6 +60,7 @@
       <input id="other" hidden placeholder="如 6号、CINITY" maxlength="100">
       <button class="primary" type="submit" data-icon="arrow">去 GitHub 确认</button>
       <small>规则公开，仅 wjhMAX 可提交</small>
+      <button type="button" id="hideFilm" hidden>隐藏这部电影</button>
     </div>
   </form>
 </dialog>

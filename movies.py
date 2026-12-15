@@ -55,7 +55,10 @@ def update():
             poster = m.get("img") or ""
             if not re.match(r"https://p\d+\.pipi\.cn/",poster):
                 poster = ""
-            result[mid] = dict(id=mid, name=m["nm"], date=date, poster=poster,
+            wish = m.get("wish")
+            if type(wish) is not int or wish < 0:
+                wish = cache.get(mid, {}).get("wish")
+            result[mid] = dict(id=mid, name=m["nm"], date=date, poster=poster, wish=wish,
                                released=bool(hot and m.get("globalReleased")))
     films = list(result.values())
     if len(films) < max(15, len(old)*0.75):
