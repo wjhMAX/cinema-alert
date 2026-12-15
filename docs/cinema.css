@@ -48,9 +48,9 @@ article:after{content:"";z-index:-1;background:linear-gradient(90deg,#222023 35%
 .info p svg{color:#d7d4d1;width:17px}
 .info strong{font-size:13px;background:#ffffff14;border:1px solid #fff2;border-radius:6px;padding:3px 9px;display:inline-block;font-weight:500}
 .actions{gap:12px;align-self:start;font-size:14px}
-.actions a,.actions button:not(.icon){padding:9px 16px;border-radius:9px;background:#ffffff15}
-.actions a{background:#f8f5ed;color:#1b1919;font-weight:650}
-.actions a:hover{background:var(--gold)}
+.actions button:not(.icon){padding:9px 16px;border-radius:9px;background:#ffffff15}
+
+
 .actions svg{width:16px;height:16px}
 .actions .icon:hover{color:#ff9987}
 .toolbar{margin:36px 0 22px;gap:20px}
@@ -112,7 +112,7 @@ form{display:grid;grid-template-columns:35% minmax(0,1fr);gap:26px;margin-top:18
   .info p{font-size:13px;margin-bottom:7px;display:block}.info p svg{display:none}
   .date{font-size:12px;margin:6px 0 10px}.date b{display:block;margin:2px 0 0}
   .info strong{font-size:12px;padding:2px 6px}.actions{grid-column:1/-1;gap:9px}
-  .actions a,.actions button:not(.icon){flex:1;padding:10px 5px}
+  .actions button:not(.icon){flex:1;padding:10px 5px}
   .toolbar{flex-direction:column-reverse;align-items:stretch;margin:22px 0 20px;gap:16px}
   .search{width:100%;border-radius:12px}input,select{font-size:16px}
   #tabs{gap:22px}#tabs button{font-size:17px}#tabs small{font-size:12px}

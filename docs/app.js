@@ -25,7 +25,7 @@ const paths={
   prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7',
   edit:'M4 20l1-5L17 3l4 4L9 19zM14 6l4 4',
   trash:'M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7',
-  arrow:'M5 12h14m-6-6 6 6-6 6',out:'M6 18L18 6M6 6h12v12',
+  arrow:'M5 12h14m-6-6 6 6-6 6',
   bell:'M5 16h14l-2-4V9a5 5 0 0 0-10 0v3zM10 20h4'
 }
 function icon(key){
@@ -105,12 +105,9 @@ function render(){
   if(days>0)date.append(el('b','距上映 '+days+' 天'))
   const info=el('div','','info')
   info.append(el('h2',r.movie),date,cinema,el('strong',r.hall||'全部影厅'))
-  const link=el('a','影院排片')
-  link.href='https://www.maoyan.com/cinema/'+r.cinema
-  link.append(icon('out'))
   const edit=button('修改',()=>openForm(r))
   edit.prepend(icon('edit'))
-  actions.append(link,edit,control('trash','删除',()=>{
+  actions.append(edit,control('trash','删除',()=>{
     if(confirm('删除《'+r.movie+'》的监控？在 GitHub 确认后生效。'))submit('delete',{id:r.id})
   }))
   detail.append(preview(f),info,actions)
