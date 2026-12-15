@@ -1,3 +1,13 @@
 [
-  {"id":"dune3-01","cinema":40320,"movie":"沙丘3","hall":"6号CINITY LED"}
+  {
+    "id": "dune3-01",
+    "cinema": 40320,
+    "movie": "沙丘3",
+    "hall": "6号CINITY LED"
+  },
+  {
+    "id": "222ebbdd-79a6-4c28-ae1d-72c0c0483fde",
+    "cinema": 40320,
+    "movie": "沙丘3"
+  }
 ]
