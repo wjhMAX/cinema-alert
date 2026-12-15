@@ -7,20 +7,6 @@
   "released": false
  },
  {
-  "id": 1552906,
-  "name": "神探之痕迹",
-  "date": "2026-10-01",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589aea4b81e327392a78653c491a0764b.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1855083,
-  "name": "悲惨世界",
-  "date": "2026-12-04",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c8b09a125ce8014b1a658bd29826ce.png?imageMogr2/quality/80",
-  "released": true
- },
- {
   "id": 1604748,
   "name": "什么意思夫妇",
   "date": "2026-10-01",
@@ -32,6 +18,20 @@
   "name": "泥面人",
   "date": "2026-11-27",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cc8bf87051114dc7995179357f0395.jpg?imageMogr2/quality/80",
+  "released": true
+ },
+ {
+  "id": 1552906,
+  "name": "神探之痕迹",
+  "date": "2026-10-01",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589aea4b81e327392a78653c491a0764b.jpg?imageMogr2/quality/80",
+  "released": true
+ },
+ {
+  "id": 1855083,
+  "name": "悲惨世界",
+  "date": "2026-12-04",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c8b09a125ce8014b1a658bd29826ce.png?imageMogr2/quality/80",
   "released": true
  },
  {
@@ -49,10 +49,10 @@
   "released": true
  },
  {
-  "id": 1436456,
-  "name": "戴高乐之战：淬炼时代",
-  "date": "2026-12-11",
-  "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e42958143d68d3c8be3d69d92405262721d4e.jpg?imageMogr2/thumbnail/2500x2500%3E",
+  "id": 1584189,
+  "name": "偷偷藏不住",
+  "date": "2026-12-12",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958145be77eac6c8b07abc2ede4071e03d.jpg?imageMogr2/quality/80",
   "released": true
  },
  {
@@ -70,10 +70,10 @@
   "released": true
  },
  {
-  "id": 1584189,
-  "name": "偷偷藏不住",
-  "date": "2026-12-12",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958145be77eac6c8b07abc2ede4071e03d.jpg?imageMogr2/quality/80",
+  "id": 1436456,
+  "name": "戴高乐之战：淬炼时代",
+  "date": "2026-12-11",
+  "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e42958143d68d3c8be3d69d92405262721d4e.jpg?imageMogr2/thumbnail/2500x2500%3E",
   "released": true
  },
  {
@@ -81,6 +81,48 @@
   "name": "珠穆朗玛：云中彼岸",
   "date": "2026-11-06",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586ec8b5c214dcd818c55251c01538e75.jpg?imageMogr2/quality/80",
+  "released": true
+ },
+ {
+  "id": 1565173,
+  "name": "见春天",
+  "date": "2026-12-31",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295814bf89a119bfd8185dea52aac674b91.jpg?imageMogr2/quality/80",
+  "released": false
+ },
+ {
+  "id": 1535847,
+  "name": "喜欢了你一整个青春",
+  "date": "2026-12-05",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c3e777e15d593b69ac363543a1003a.jpeg?imageMogr2/quality/80",
+  "released": true
+ },
+ {
+  "id": 1545360,
+  "name": "奥德赛",
+  "date": "2026-08-14",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b7bf877e82bf4ea94b3f71a8b7fea1c.JPG?imageMogr2/quality/80",
+  "released": true
+ },
+ {
+  "id": 1503022,
+  "name": "西游记之真假美猴王",
+  "date": "2026-12-05",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958143d65c26e387f07590c0bd7a56a9dc.jpg?imageMogr2/quality/80",
+  "released": true
+ },
+ {
+  "id": 1525868,
+  "name": "八仙！",
+  "date": "2026-07-18",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b777e14dc8beb24efa367ca77fadc00.jpg?imageMogr2/quality/80",
+  "released": true
+ },
+ {
+  "id": 1217236,
+  "name": "悲伤逆流成河",
+  "date": "2026-11-27",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c5beb818dd477e1b13eb585eee2d2e.jpg?imageMogr2/quality/80",
   "released": true
  },
  {
@@ -96,20 +138,6 @@
   "date": "2026-12-31",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429586e8016e3bf88c73580e9f2c0e75e4a1.jpg?imageMogr2/quality/80",
   "released": false
- },
- {
-  "id": 1535847,
-  "name": "喜欢了你一整个青春",
-  "date": "2026-12-05",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c3e777e15d593b69ac363543a1003a.jpeg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1525868,
-  "name": "八仙！",
-  "date": "2026-07-18",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b777e14dc8beb24efa367ca77fadc00.jpg?imageMogr2/quality/80",
-  "released": true
  },
  {
   "id": 1563514,
@@ -133,6 +161,13 @@
   "released": true
  },
  {
+  "id": 1783319,
+  "name": "沧海琴声",
+  "date": "2026-12-12",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429581477e4a1bd6d1fae51d59773cfdecc2.jpg?imageMogr2/quality/80",
+  "released": true
+ },
+ {
   "id": 1515986,
   "name": "指尖谋杀",
   "date": "2026-11-28",
@@ -140,10 +175,17 @@
   "released": true
  },
  {
-  "id": 1545360,
-  "name": "奥德赛",
-  "date": "2026-08-14",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b7bf877e82bf4ea94b3f71a8b7fea1c.JPG?imageMogr2/quality/80",
+  "id": 1441786,
+  "name": "沙丘2",
+  "date": "2026-12-04",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a16e33d69ea4021c5abaad142c6e.png?imageMogr2/quality/80",
+  "released": true
+ },
+ {
+  "id": 1587931,
+  "name": "痴迷",
+  "date": "2026-07-24",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b78015c2ea403cbc5a590947f64d171.jpg?imageMogr2/quality/80",
   "released": true
  },
  {
@@ -168,25 +210,11 @@
   "released": true
  },
  {
-  "id": 1503022,
-  "name": "西游记之真假美猴王",
-  "date": "2026-12-05",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958143d65c26e387f07590c0bd7a56a9dc.jpg?imageMogr2/quality/80",
+  "id": 1640476,
+  "name": "生日快乐",
+  "date": "2026-10-23",
+  "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429589a5c25c25be73f6700627bd1b481a2a.jpg?imageMogr2/thumbnail/2500x2500%3E",
   "released": true
- },
- {
-  "id": 1783319,
-  "name": "沧海琴声",
-  "date": "2026-12-12",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429581477e4a1bd6d1fae51d59773cfdecc2.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1565173,
-  "name": "见春天",
-  "date": "2026-12-31",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e4295814bf89a119bfd8185dea52aac674b91.jpg?imageMogr2/quality/80",
-  "released": false
  },
  {
   "id": 1850640,
@@ -196,18 +224,11 @@
   "released": true
  },
  {
-  "id": 1441786,
-  "name": "沙丘2",
-  "date": "2026-12-04",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a16e33d69ea4021c5abaad142c6e.png?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1587931,
-  "name": "痴迷",
-  "date": "2026-07-24",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958b78015c2ea403cbc5a590947f64d171.jpg?imageMogr2/quality/80",
-  "released": true
+  "id": 1875806,
+  "name": "雨季诗章",
+  "date": "2026-12-16",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d3e32b7868d3e3ee23394ed36454.png?imageMogr2/quality/80",
+  "released": false
  },
  {
   "id": 1335906,
@@ -224,13 +245,6 @@
   "released": true
  },
  {
-  "id": 1875806,
-  "name": "雨季诗章",
-  "date": "2026-12-16",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d3e32b7868d3e3ee23394ed36454.png?imageMogr2/quality/80",
-  "released": false
- },
- {
   "id": 1528975,
   "name": "小猪佩奇·完美假期",
   "date": "2026-10-01",
@@ -245,24 +259,10 @@
   "released": true
  },
  {
-  "id": 1217236,
-  "name": "悲伤逆流成河",
-  "date": "2026-11-27",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c5beb818dd477e1b13eb585eee2d2e.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
   "id": 1533022,
   "name": "红衣新娘",
   "date": "2026-12-07",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958149a1b8193b6d8a1dae616f499767dc.JPG?imageMogr2/quality/80",
-  "released": true
- },
- {
-  "id": 1374350,
-  "name": "试探",
-  "date": "2026-11-21",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a14a13d6993b62951b5dd37f528f.jpg?imageMogr2/quality/80",
   "released": true
  },
  {
@@ -271,6 +271,13 @@
   "date": "2026-12-18",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d3e324a184948d6b110a68ea90f9.jpg?imageMogr2/quality/80",
   "released": false
+ },
+ {
+  "id": 1374350,
+  "name": "试探",
+  "date": "2026-11-21",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a14a13d6993b62951b5dd37f528f.jpg?imageMogr2/quality/80",
+  "released": true
  },
  {
   "id": 246966,
@@ -329,13 +336,6 @@
   "released": true
  },
  {
-  "id": 1619582,
-  "name": "马兰花开的声音",
-  "date": "2026-11-25",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585ce325c2ac6cea40d95de7f45a7f4ad.jpg?imageMogr2/quality/80",
-  "released": true
- },
- {
   "id": 1492796,
   "name": "时间里的爱人",
   "date": "2026-11-28",
@@ -348,6 +348,13 @@
   "date": "2026-12-04",
   "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958148d314d5b288b0743d5b3d1df44ac5.png?imageMogr2/quality/80",
   "released": true
+ },
+ {
+  "id": 1501820,
+  "name": "师生",
+  "date": "2026-12-18",
+  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958143d6e323cbcb24eee5df83b61373a3.jpg?imageMogr2/quality/80",
+  "released": false
  },
  {
   "id": 642857,
@@ -390,20 +397,6 @@
   "date": "1986-08-02",
   "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429586ef87ea425cb15d51bc3b3b2ad7a550.jpg?imageMogr2/thumbnail/2500x2500%3E",
   "released": true
- },
- {
-  "id": 1640476,
-  "name": "生日快乐",
-  "date": "2026-10-23",
-  "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429589a5c25c25be73f6700627bd1b481a2a.jpg?imageMogr2/thumbnail/2500x2500%3E",
-  "released": true
- },
- {
-  "id": 1501820,
-  "name": "师生",
-  "date": "2026-12-18",
-  "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958143d6e323cbcb24eee5df83b61373a3.jpg?imageMogr2/quality/80",
-  "released": false
  },
  {
   "id": 1504566,
