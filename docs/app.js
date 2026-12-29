@@ -106,6 +106,7 @@ function render(){
   if(days>0)date.append(el('b','距上映 '+days+' 天'))
   const info=el('div','','info')
   info.append(el('h2',r.movie),date,cinema,el('strong',r.hall||'全部影厅'))
+  info.append(el('strong',r.date?'观影 '+r.date.replaceAll('-','.'):'不限日期'))
   const edit=button('修改',()=>openForm(r))
   edit.prepend(icon('edit'))
   actions.append(edit,control('trash','删除',()=>{
@@ -305,7 +306,13 @@ $('hall').onchange=()=>{
   $('other').required=custom
 }
 
+function dateTip(){
+  const day=filmOf($('movie').value.trim()).date
+  $('dateTip').textContent=$('showDate').value?'仅提醒所选日期的场次':!day?'未查到上映日，请选择观影日期':day<today()?'上映日已过，请选择观影日期':'留空默认上映日 '+day
+}
+$('showDate').oninput=dateTip
 function showPreview(f){
+  dateTip()
   const note=el('small',release(f))
   if(Number.isInteger(f.wish))note.append(el('span',wishText(f.wish),'wish'))
   $('preview').replaceChildren(preview(f),el('strong',f.name),note)
@@ -320,6 +327,8 @@ function showPreview(f){
 }
 function openForm(r,f){
   if(saving||$('reload').disabled)return
+  $('showDate').min=today()
+  $('showDate').value=r?.date||''
   editing=r
   $('title').textContent=r?'修改监控':'添加监控'
   $('choices').replaceChildren()
@@ -366,7 +375,7 @@ function showCities(query){
 $('cin').oninput=()=>{cid=null;$('addr').textContent='请从列表选择影院';showCities($('cin').value)}
 
 $('form').addEventListener('focusin',e=>{
-  if(['hall','other'].includes(e.target.id)){
+  if(['hall','other','showDate'].includes(e.target.id)){
     $('choices').replaceChildren()
     $('options').replaceChildren()
   }
@@ -379,7 +388,12 @@ $('form').onsubmit=e=>{
   const movie=$('movie').value.trim()
   const hall=($('other').hidden?$('hall'):$('other')).value.trim()
   if(!movie||(!$('other').hidden&&!hall)||/[\x00-\x1f@<>]/.test(movie+hall))return alert('请检查电影和影厅名称')
-  submit(editing?'edit':'add',{id:editing?.id||crypto.randomUUID(),cinema:Number(cid),movie,hall})
+  const date=$('showDate').value||filmOf(movie).date
+  if(!date||date<today()){
+    $('showDate').focus()
+    return alert(date?'上映日已过，请选择今天或以后的观影日期':'未查到上映日，请选择观影日期')
+  }
+  submit(editing?'edit':'add',{id:editing?.id||crypto.randomUUID(),cinema:Number(cid),movie,hall,date})
 }
 let saving=false
 async function submit(action,fields){

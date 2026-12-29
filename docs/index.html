@@ -7,8 +7,8 @@
 <title>放映信箱 · 天津</title>
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
-<link rel="stylesheet" href="cinema.css?v=5">
-<script defer src="app.js?v=8"></script>
+<link rel="stylesheet" href="cinema.css?v=6">
+<script defer src="app.js?v=10"></script>
 </head>
 <body>
 <header><div class="wrap flex">
@@ -60,6 +60,9 @@
       <label for="hall">影厅</label>
       <select id="hall"></select>
       <input id="other" hidden placeholder="如 6号、CINITY" maxlength="100">
+      <label for="showDate">观影日期</label>
+      <input id="showDate" type="date" aria-describedby="dateTip" style="color-scheme:dark;min-width:0;width:100%">
+      <small id="dateTip"></small>
       <button class="primary" type="submit" id="save">保存</button>
       <small>任何人均可修改监控</small>
       <button type="button" id="hideFilm" hidden>隐藏这部电影</button>
