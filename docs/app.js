@@ -306,12 +306,17 @@ $('hall').onchange=()=>{
   $('other').required=custom
 }
 
+let customDate=false
 function dateTip(){
   const day=filmOf($('movie').value.trim()).date
   $('dateTip').textContent=$('showDate').value?'仅提醒所选日期的场次':!day?'未查到上映日，请选择观影日期':day<today()?'上映日已过，请选择观影日期':'留空默认上映日 '+day
 }
-$('showDate').oninput=dateTip
+$('showDate').oninput=()=>{
+  customDate=!!$('showDate').value
+  dateTip()
+}
 function showPreview(f){
+  if(!customDate)$('showDate').value=f.date>=today()?f.date:''
   dateTip()
   const note=el('small',release(f))
   if(Number.isInteger(f.wish))note.append(el('span',wishText(f.wish),'wish'))
@@ -327,6 +332,7 @@ function showPreview(f){
 }
 function openForm(r,f){
   if(saving||$('reload').disabled)return
+  customDate=!!r?.date
   $('showDate').min=today()
   $('showDate').value=r?.date||''
   editing=r
